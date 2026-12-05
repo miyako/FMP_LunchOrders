@@ -1,0 +1,137 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 0,
+	"windowMinHeight": 0,
+	"windowMaxWidth": 32767,
+	"windowMaxHeight": 32767,
+	"rightMargin": 20,
+	"bottomMargin": 20,
+	"windowTitle": "メニュー一覧",
+	"destination": "detailScreen",
+	"method": "method.4dm",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"headerRect": {
+					"type": "rectangle",
+					"left": 0,
+					"top": 0,
+					"width": 720,
+					"height": 56,
+					"fill": "#2C3E50",
+					"stroke": "#2C3E50"
+				},
+				"headerTitle": {
+					"type": "text",
+					"text": "メニュー一覧",
+					"left": 20,
+					"top": 14,
+					"width": 400,
+					"height": 28,
+					"fontSize": 20,
+					"fontWeight": "bold",
+					"stroke": "#FFFFFF"
+				},
+				"countText": {
+					"type": "input",
+					"dataSource": "Form.countText",
+					"dataSourceTypeHint": "text",
+					"left": 560,
+					"top": 14,
+					"width": 140,
+					"height": 26,
+					"enterable": false,
+					"borderStyle": "none",
+					"hideFocusRing": true,
+					"textAlign": "right",
+					"stroke": "#FFFFFF"
+				},
+				"itemsList": {
+					"type": "listbox",
+					"left": 20,
+					"top": 72,
+					"width": 680,
+					"height": 380,
+					"resizingMode": "legacy",
+					"currentItemSource": "Form.selectedItem",
+					"dataSource": "Form.items",
+					"listboxType": "collection",
+					"columns": [
+						{
+							"name": "colIname",
+							"dataSource": "This.name",
+							"width": 200,
+							"minWidth": 100,
+							"truncateMode": "none",
+							"header": {
+								"name": "hcolIname",
+								"text": "商品名"
+							}
+						},
+						{
+							"name": "colIstore",
+							"dataSource": "This.storeName",
+							"width": 160,
+							"minWidth": 80,
+							"truncateMode": "none",
+							"header": {
+								"name": "hcolIstore",
+								"text": "店舗"
+							}
+						},
+						{
+							"name": "colIprice",
+							"dataSource": "This.price",
+							"width": 90,
+							"minWidth": 45,
+							"truncateMode": "none",
+							"header": {
+								"name": "hcolIprice",
+								"text": "価格"
+							},
+							"horizontalAlignment": "right"
+						},
+						{
+							"name": "colIfav",
+							"dataSource": "This.isFavorite",
+							"width": 90,
+							"minWidth": 45,
+							"truncateMode": "none",
+							"header": {
+								"name": "hcolIfav",
+								"text": "おすすめ"
+							}
+						}
+					],
+					"events": [
+						"onDoubleClick"
+					],
+					"method": "ObjectMethods/itemsList.4dm"
+				},
+				"btnAdd": {
+					"type": "button",
+					"text": "メニューを追加",
+					"left": 20,
+					"top": 470,
+					"width": 140,
+					"height": 34,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnAdd.4dm"
+				}
+			}
+		}
+	],
+	"events": [
+		"onLoad"
+	]
+}

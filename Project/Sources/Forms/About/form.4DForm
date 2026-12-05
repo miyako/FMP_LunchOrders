@@ -1,0 +1,84 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 0,
+	"windowMinHeight": 0,
+	"windowMaxWidth": 32767,
+	"windowMaxHeight": 32767,
+	"rightMargin": 20,
+	"bottomMargin": 20,
+	"windowTitle": "このアプリについて",
+	"destination": "detailScreen",
+	"method": "method.4dm",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"appTitle": {
+					"type": "text",
+					"text": "弁当とりまとめ",
+					"left": 0,
+					"top": 60,
+					"width": 480,
+					"height": 40,
+					"textAlign": "center",
+					"fontSize": 24,
+					"fontWeight": "bold"
+				},
+				"versionText": {
+					"type": "text",
+					"text": "Version 1.0（4D移植版）— 原作：Claris FileMaker サンプルアプリ 0102 弁当取りまとめ",
+					"left": 0,
+					"top": 110,
+					"width": 480,
+					"height": 20,
+					"textAlign": "center",
+					"fontSize": 12
+				},
+				"systemTitle": {
+					"type": "input",
+					"dataSource": "Form.systemTitle",
+					"dataSourceTypeHint": "text",
+					"left": 190,
+					"top": 160,
+					"width": 280,
+					"height": 24,
+					"enterable": false,
+					"borderStyle": "none",
+					"hideFocusRing": true
+				},
+				"noteText": {
+					"type": "text",
+					"text": "弁当の注文・店舗・利用者・集計を管理するサンプルアプリケーションです。",
+					"left": 0,
+					"top": 220,
+					"width": 480,
+					"height": 20,
+					"textAlign": "center",
+					"fontSize": 12
+				},
+				"btnClose": {
+					"type": "button",
+					"text": "閉じる",
+					"left": 200,
+					"top": 280,
+					"width": 80,
+					"height": 32,
+					"events": [
+						"onClick"
+					],
+					"action": "cancel"
+				}
+			}
+		}
+	],
+	"events": [
+		"onLoad"
+	]
+}

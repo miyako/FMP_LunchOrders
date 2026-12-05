@@ -1,0 +1,351 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 0,
+	"windowMinHeight": 0,
+	"windowMaxWidth": 32767,
+	"windowMaxHeight": 32767,
+	"rightMargin": 20,
+	"bottomMargin": 20,
+	"windowTitle": "集計出力",
+	"destination": "detailScreen",
+	"method": "method.4dm",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"headerRect": {
+					"type": "rectangle",
+					"left": 0,
+					"top": 0,
+					"width": 720,
+					"height": 56,
+					"fill": "#2C3E50",
+					"stroke": "#2C3E50"
+				},
+				"headerTitle": {
+					"type": "text",
+					"text": "集計出力",
+					"left": 20,
+					"top": 14,
+					"width": 400,
+					"height": 28,
+					"fontSize": 20,
+					"fontWeight": "bold",
+					"stroke": "#FFFFFF"
+				},
+				"lblDay": {
+					"type": "text",
+					"text": "日別集計",
+					"left": 20,
+					"top": 72,
+					"width": 120,
+					"height": 20,
+					"fontSize": 12,
+					"stroke": "#444444"
+				},
+				"dayList": {
+					"type": "listbox",
+					"left": 20,
+					"top": 96,
+					"width": 320,
+					"height": 140,
+					"resizingMode": "legacy",
+					"currentItemSource": "Form.selectedDay",
+					"dataSource": "Form.dayList",
+					"listboxType": "collection",
+					"columns": [
+						{
+							"name": "colDay",
+							"dataSource": "This.label",
+							"width": 300,
+							"minWidth": 150,
+							"truncateMode": "none",
+							"header": {
+								"name": "hcolDay",
+								"text": "日付"
+							}
+						}
+					],
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/dayList.4dm"
+				},
+				"dayTitle": {
+					"type": "input",
+					"dataSource": "Form.dayTitle",
+					"dataSourceTypeHint": "text",
+					"left": 20,
+					"top": 248,
+					"width": 320,
+					"height": 22,
+					"enterable": false,
+					"borderStyle": "none",
+					"hideFocusRing": true,
+					"fontWeight": "bold"
+				},
+				"dayRowsList": {
+					"type": "listbox",
+					"left": 20,
+					"top": 276,
+					"width": 320,
+					"height": 180,
+					"resizingMode": "legacy",
+					"dataSource": "Form.dayRows",
+					"listboxType": "collection",
+					"columns": [
+						{
+							"name": "colDS",
+							"dataSource": "This.store",
+							"width": 110,
+							"minWidth": 55,
+							"truncateMode": "none",
+							"header": {
+								"name": "hcolDS",
+								"text": "店舗"
+							}
+						},
+						{
+							"name": "colDI",
+							"dataSource": "This.item",
+							"width": 130,
+							"minWidth": 65,
+							"truncateMode": "none",
+							"header": {
+								"name": "hcolDI",
+								"text": "商品"
+							}
+						},
+						{
+							"name": "colDC",
+							"dataSource": "This.count",
+							"width": 40,
+							"minWidth": 40,
+							"truncateMode": "none",
+							"header": {
+								"name": "hcolDC",
+								"text": "数"
+							},
+							"horizontalAlignment": "right"
+						},
+						{
+							"name": "colDT",
+							"dataSource": "This.total",
+							"width": 60,
+							"minWidth": 40,
+							"truncateMode": "none",
+							"header": {
+								"name": "hcolDT",
+								"text": "金額"
+							},
+							"horizontalAlignment": "right"
+						}
+					]
+				},
+				"dayTotalText": {
+					"type": "input",
+					"dataSource": "Form.dayTotalText",
+					"dataSourceTypeHint": "text",
+					"left": 20,
+					"top": 470,
+					"width": 320,
+					"height": 24,
+					"enterable": false,
+					"borderStyle": "none",
+					"hideFocusRing": true,
+					"fontWeight": "bold"
+				},
+				"lblMonth": {
+					"type": "text",
+					"text": "月別・利用者別集計",
+					"left": 360,
+					"top": 72,
+					"width": 200,
+					"height": 20,
+					"fontSize": 12,
+					"stroke": "#444444"
+				},
+				"lblMonthPick": {
+					"type": "text",
+					"text": "月",
+					"left": 360,
+					"top": 110,
+					"width": 60,
+					"height": 20,
+					"fontSize": 12,
+					"stroke": "#444444"
+				},
+				"monthList": {
+					"type": "listbox",
+					"left": 360,
+					"top": 134,
+					"width": 160,
+					"height": 60,
+					"resizingMode": "legacy",
+					"currentItemSource": "Form.selectedMonth",
+					"dataSource": "Form.monthList",
+					"listboxType": "collection",
+					"columns": [
+						{
+							"name": "colMonth",
+							"dataSource": "This.label",
+							"width": 140,
+							"minWidth": 70,
+							"truncateMode": "none",
+							"header": {
+								"name": "hcolMonth",
+								"text": "月"
+							}
+						}
+					],
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/monthList.4dm"
+				},
+				"lblUserPick": {
+					"type": "text",
+					"text": "利用者",
+					"left": 530,
+					"top": 110,
+					"width": 60,
+					"height": 20,
+					"fontSize": 12,
+					"stroke": "#444444"
+				},
+				"userPickList": {
+					"type": "listbox",
+					"left": 530,
+					"top": 134,
+					"width": 170,
+					"height": 60,
+					"resizingMode": "legacy",
+					"currentItemSource": "Form.selectedUser",
+					"dataSource": "Form.userList",
+					"listboxType": "collection",
+					"columns": [
+						{
+							"name": "colUPick",
+							"dataSource": "This.label",
+							"width": 150,
+							"minWidth": 75,
+							"truncateMode": "none",
+							"header": {
+								"name": "hcolUPick",
+								"text": "利用者"
+							}
+						}
+					],
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/userPickList.4dm"
+				},
+				"monthTitle": {
+					"type": "input",
+					"dataSource": "Form.monthTitle",
+					"dataSourceTypeHint": "text",
+					"left": 360,
+					"top": 210,
+					"width": 340,
+					"height": 22,
+					"enterable": false,
+					"borderStyle": "none",
+					"hideFocusRing": true,
+					"fontWeight": "bold"
+				},
+				"monthRowsList": {
+					"type": "listbox",
+					"left": 360,
+					"top": 238,
+					"width": 340,
+					"height": 200,
+					"resizingMode": "legacy",
+					"dataSource": "Form.monthRows",
+					"listboxType": "collection",
+					"columns": [
+						{
+							"name": "colMDate",
+							"dataSource": "This.date",
+							"width": 70,
+							"minWidth": 40,
+							"truncateMode": "none",
+							"header": {
+								"name": "hcolMDate",
+								"text": "日付"
+							}
+						},
+						{
+							"name": "colMItem",
+							"dataSource": "This.item",
+							"width": 140,
+							"minWidth": 70,
+							"truncateMode": "none",
+							"header": {
+								"name": "hcolMItem",
+								"text": "商品"
+							}
+						},
+						{
+							"name": "colMStore",
+							"dataSource": "This.store",
+							"width": 110,
+							"minWidth": 55,
+							"truncateMode": "none",
+							"header": {
+								"name": "hcolMStore",
+								"text": "店舗"
+							}
+						},
+						{
+							"name": "colMPrice",
+							"dataSource": "This.price",
+							"width": 60,
+							"minWidth": 40,
+							"truncateMode": "none",
+							"header": {
+								"name": "hcolMPrice",
+								"text": "価格"
+							},
+							"horizontalAlignment": "right"
+						},
+						{
+							"name": "colMSettled",
+							"dataSource": "This.settled",
+							"width": 50,
+							"minWidth": 40,
+							"truncateMode": "none",
+							"header": {
+								"name": "hcolMSettled",
+								"text": "精算"
+							}
+						}
+					]
+				},
+				"monthTotalText": {
+					"type": "input",
+					"dataSource": "Form.monthTotalText",
+					"dataSourceTypeHint": "text",
+					"left": 360,
+					"top": 470,
+					"width": 340,
+					"height": 24,
+					"enterable": false,
+					"borderStyle": "none",
+					"hideFocusRing": true,
+					"fontWeight": "bold"
+				}
+			}
+		}
+	],
+	"events": [
+		"onLoad"
+	]
+}

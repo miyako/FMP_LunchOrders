@@ -1,0 +1,148 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 0,
+	"windowMinHeight": 0,
+	"windowMaxWidth": 32767,
+	"windowMaxHeight": 32767,
+	"rightMargin": 20,
+	"bottomMargin": 20,
+	"windowTitle": "利用者一覧",
+	"destination": "detailScreen",
+	"method": "method.4dm",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"headerRect": {
+					"type": "rectangle",
+					"left": 0,
+					"top": 0,
+					"width": 720,
+					"height": 56,
+					"fill": "#2C3E50",
+					"stroke": "#2C3E50"
+				},
+				"headerTitle": {
+					"type": "text",
+					"text": "利用者一覧",
+					"left": 20,
+					"top": 14,
+					"width": 400,
+					"height": 28,
+					"fontSize": 20,
+					"fontWeight": "bold",
+					"stroke": "#FFFFFF"
+				},
+				"countText": {
+					"type": "input",
+					"dataSource": "Form.countText",
+					"dataSourceTypeHint": "text",
+					"left": 560,
+					"top": 14,
+					"width": 140,
+					"height": 26,
+					"enterable": false,
+					"borderStyle": "none",
+					"hideFocusRing": true,
+					"textAlign": "right",
+					"stroke": "#FFFFFF"
+				},
+				"usersList": {
+					"type": "listbox",
+					"left": 20,
+					"top": 72,
+					"width": 680,
+					"height": 380,
+					"resizingMode": "legacy",
+					"currentItemSource": "Form.selectedUser",
+					"dataSource": "Form.users",
+					"listboxType": "collection",
+					"columns": [
+						{
+							"name": "colUname",
+							"dataSource": "This.name",
+							"width": 160,
+							"minWidth": 80,
+							"truncateMode": "none",
+							"header": {
+								"name": "hcolUname",
+								"text": "氏名"
+							}
+						},
+						{
+							"name": "colUkana",
+							"dataSource": "This.nameKana",
+							"width": 160,
+							"minWidth": 80,
+							"truncateMode": "none",
+							"header": {
+								"name": "hcolUkana",
+								"text": "カナ"
+							}
+						},
+						{
+							"name": "colUno",
+							"dataSource": "This.employeeNo",
+							"width": 110,
+							"minWidth": 55,
+							"truncateMode": "none",
+							"header": {
+								"name": "hcolUno",
+								"text": "管理番号"
+							}
+						},
+						{
+							"name": "colUdept",
+							"dataSource": "This.department",
+							"width": 160,
+							"minWidth": 80,
+							"truncateMode": "none",
+							"header": {
+								"name": "hcolUdept",
+								"text": "所属"
+							}
+						},
+						{
+							"name": "colUtotal",
+							"dataSource": "This.orderTotal",
+							"width": 110,
+							"minWidth": 55,
+							"truncateMode": "none",
+							"header": {
+								"name": "hcolUtotal",
+								"text": "依頼総額"
+							},
+							"horizontalAlignment": "right"
+						}
+					],
+					"events": [
+						"onDoubleClick"
+					],
+					"method": "ObjectMethods/usersList.4dm"
+				},
+				"btnAdd": {
+					"type": "button",
+					"text": "利用者を追加",
+					"left": 20,
+					"top": 470,
+					"width": 140,
+					"height": 34,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnAdd.4dm"
+				}
+			}
+		}
+	],
+	"events": [
+		"onLoad"
+	]
+}

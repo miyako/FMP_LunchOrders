@@ -1,0 +1,335 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 0,
+	"windowMinHeight": 0,
+	"windowMaxWidth": 32767,
+	"windowMaxHeight": 32767,
+	"rightMargin": 20,
+	"bottomMargin": 20,
+	"windowTitle": "注文する",
+	"destination": "detailScreen",
+	"method": "method.4dm",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"headerRect": {
+					"type": "rectangle",
+					"left": 0,
+					"top": 0,
+					"width": 720,
+					"height": 56,
+					"fill": "#2C3E50",
+					"stroke": "#2C3E50"
+				},
+				"headerTitle": {
+					"type": "text",
+					"text": "注文する",
+					"left": 20,
+					"top": 14,
+					"width": 400,
+					"height": 28,
+					"fontSize": 20,
+					"fontWeight": "bold",
+					"stroke": "#FFFFFF"
+				},
+				"lblUser": {
+					"type": "text",
+					"text": "依頼者",
+					"left": 20,
+					"top": 68,
+					"width": 120,
+					"height": 20,
+					"fontSize": 12,
+					"stroke": "#444444"
+				},
+				"userList": {
+					"type": "listbox",
+					"left": 20,
+					"top": 92,
+					"width": 220,
+					"height": 160,
+					"resizingMode": "legacy",
+					"currentItemSource": "Form.selectedUserItem",
+					"dataSource": "Form.userList",
+					"listboxType": "collection",
+					"columns": [
+						{
+							"name": "colUser",
+							"dataSource": "This.label",
+							"width": 200,
+							"minWidth": 100,
+							"truncateMode": "none",
+							"header": {
+								"name": "hcolUser",
+								"text": "依頼者"
+							}
+						}
+					]
+				},
+				"lblFav": {
+					"type": "text",
+					"text": "お気に入り",
+					"left": 20,
+					"top": 272,
+					"width": 120,
+					"height": 20,
+					"fontSize": 12,
+					"stroke": "#444444"
+				},
+				"btnFav1": {
+					"type": "button",
+					"text": "★1",
+					"left": 20,
+					"top": 298,
+					"width": 72,
+					"height": 34,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnFav1.4dm"
+				},
+				"btnFav2": {
+					"type": "button",
+					"text": "★2",
+					"left": 100,
+					"top": 298,
+					"width": 72,
+					"height": 34,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnFav2.4dm"
+				},
+				"btnFav3": {
+					"type": "button",
+					"text": "★3",
+					"left": 180,
+					"top": 298,
+					"width": 72,
+					"height": 34,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnFav3.4dm"
+				},
+				"lblStore": {
+					"type": "text",
+					"text": "店舗で絞り込み",
+					"left": 260,
+					"top": 68,
+					"width": 160,
+					"height": 20,
+					"fontSize": 12,
+					"stroke": "#444444"
+				},
+				"storeList": {
+					"type": "listbox",
+					"left": 260,
+					"top": 92,
+					"width": 440,
+					"height": 86,
+					"resizingMode": "legacy",
+					"currentItemSource": "Form.selectedStoreItem",
+					"dataSource": "Form.storeList",
+					"listboxType": "collection",
+					"columns": [
+						{
+							"name": "colStore",
+							"dataSource": "This.label",
+							"width": 420,
+							"minWidth": 210,
+							"truncateMode": "none",
+							"header": {
+								"name": "hcolStore",
+								"text": "店舗"
+							}
+						}
+					],
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/storeList.4dm"
+				},
+				"lblMenu": {
+					"type": "text",
+					"text": "メニュー",
+					"left": 260,
+					"top": 190,
+					"width": 120,
+					"height": 20,
+					"fontSize": 12,
+					"stroke": "#444444"
+				},
+				"menuList": {
+					"type": "listbox",
+					"left": 260,
+					"top": 214,
+					"width": 440,
+					"height": 180,
+					"resizingMode": "legacy",
+					"currentItemSource": "Form.selectedMenu",
+					"dataSource": "Form.menus",
+					"listboxType": "collection",
+					"columns": [
+						{
+							"name": "colName",
+							"dataSource": "This.name",
+							"width": 210,
+							"minWidth": 105,
+							"truncateMode": "none",
+							"header": {
+								"name": "hcolName",
+								"text": "商品名"
+							}
+						},
+						{
+							"name": "colStore",
+							"dataSource": "This.storeName",
+							"width": 130,
+							"minWidth": 65,
+							"truncateMode": "none",
+							"header": {
+								"name": "hcolStore",
+								"text": "店舗"
+							}
+						},
+						{
+							"name": "colPrice",
+							"dataSource": "This.price",
+							"width": 80,
+							"minWidth": 40,
+							"truncateMode": "none",
+							"header": {
+								"name": "hcolPrice",
+								"text": "価格"
+							},
+							"horizontalAlignment": "right"
+						}
+					],
+					"events": [
+						"onDoubleClick"
+					],
+					"method": "ObjectMethods/menuList.4dm"
+				},
+				"lblCart": {
+					"type": "text",
+					"text": "注文リスト",
+					"left": 260,
+					"top": 406,
+					"width": 120,
+					"height": 20,
+					"fontSize": 12,
+					"stroke": "#444444"
+				},
+				"cartList": {
+					"type": "listbox",
+					"left": 260,
+					"top": 430,
+					"width": 440,
+					"height": 64,
+					"resizingMode": "legacy",
+					"dataSource": "Form.cart",
+					"listboxType": "collection",
+					"columns": [
+						{
+							"name": "colItem",
+							"dataSource": "This.label",
+							"width": 330,
+							"minWidth": 165,
+							"truncateMode": "none",
+							"header": {
+								"name": "hcolItem",
+								"text": "商品"
+							}
+						},
+						{
+							"name": "colCartPrice",
+							"dataSource": "This.priceText",
+							"width": 90,
+							"minWidth": 45,
+							"truncateMode": "none",
+							"header": {
+								"name": "hcolCartPrice",
+								"text": "価格"
+							},
+							"horizontalAlignment": "right"
+						}
+					]
+				},
+				"totalText": {
+					"type": "input",
+					"dataSource": "Form.totalText",
+					"dataSourceTypeHint": "text",
+					"left": 260,
+					"top": 508,
+					"width": 220,
+					"height": 24,
+					"enterable": false,
+					"borderStyle": "none",
+					"hideFocusRing": true,
+					"fontWeight": "bold"
+				},
+				"cartCount": {
+					"type": "input",
+					"dataSource": "Form.cartCount",
+					"dataSourceTypeHint": "text",
+					"left": 490,
+					"top": 508,
+					"width": 120,
+					"height": 24,
+					"enterable": false,
+					"borderStyle": "none",
+					"hideFocusRing": true,
+					"textAlign": "right"
+				},
+				"btnAddMenu": {
+					"type": "button",
+					"text": "追加",
+					"left": 260,
+					"top": 546,
+					"width": 90,
+					"height": 34,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnAddMenu.4dm"
+				},
+				"btnClear": {
+					"type": "button",
+					"text": "び直す",
+					"left": 360,
+					"top": 546,
+					"width": 90,
+					"height": 34,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnClear.4dm"
+				},
+				"btnSubmit": {
+					"type": "button",
+					"text": "注文を確定",
+					"left": 560,
+					"top": 546,
+					"width": 140,
+					"height": 34,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnSubmit.4dm"
+				}
+			}
+		}
+	],
+	"events": [
+		"onLoad"
+	]
+}

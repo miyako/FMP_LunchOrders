@@ -1,0 +1,182 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 0,
+	"windowMinHeight": 0,
+	"windowMaxWidth": 32767,
+	"windowMaxHeight": 32767,
+	"rightMargin": 20,
+	"bottomMargin": 20,
+	"windowTitle": "オススメ設定",
+	"destination": "detailScreen",
+	"method": "method.4dm",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"headerRect": {
+					"type": "rectangle",
+					"left": 0,
+					"top": 0,
+					"width": 720,
+					"height": 56,
+					"fill": "#2C3E50",
+					"stroke": "#2C3E50"
+				},
+				"headerTitle": {
+					"type": "text",
+					"text": "オススメ設定",
+					"left": 20,
+					"top": 14,
+					"width": 400,
+					"height": 28,
+					"fontSize": 20,
+					"fontWeight": "bold",
+					"stroke": "#FFFFFF"
+				},
+				"note": {
+					"type": "text",
+					"text": "オススメの商品を3つまで選びます。注文画面にボタンとして表示されます。",
+					"left": 20,
+					"top": 72,
+					"width": 680,
+					"height": 20,
+					"fontSize": 12,
+					"stroke": "#444444"
+				},
+				"lblFav1": {
+					"type": "text",
+					"text": "オススメ1",
+					"left": 20,
+					"top": 120,
+					"width": 120,
+					"height": 20,
+					"fontSize": 12,
+					"stroke": "#444444"
+				},
+				"favList1": {
+					"type": "listbox",
+					"left": 140,
+					"top": 116,
+					"width": 560,
+					"height": 52,
+					"resizingMode": "legacy",
+					"currentItemSource": "Form.favSel1",
+					"dataSource": "Form.allMenus",
+					"listboxType": "collection",
+					"columns": [
+						{
+							"name": "colFav1",
+							"dataSource": "This.label",
+							"width": 540,
+							"minWidth": 270,
+							"truncateMode": "none",
+							"header": {
+								"name": "hcolFav1",
+								"text": "オススメ1"
+							}
+						}
+					]
+				},
+				"lblFav2": {
+					"type": "text",
+					"text": "オススメ2",
+					"left": 20,
+					"top": 200,
+					"width": 120,
+					"height": 20,
+					"fontSize": 12,
+					"stroke": "#444444"
+				},
+				"favList2": {
+					"type": "listbox",
+					"left": 140,
+					"top": 196,
+					"width": 560,
+					"height": 52,
+					"resizingMode": "legacy",
+					"currentItemSource": "Form.favSel2",
+					"dataSource": "Form.allMenus",
+					"listboxType": "collection",
+					"columns": [
+						{
+							"name": "colFav2",
+							"dataSource": "This.label",
+							"width": 540,
+							"minWidth": 270,
+							"truncateMode": "none",
+							"header": {
+								"name": "hcolFav2",
+								"text": "オススメ2"
+							}
+						}
+					]
+				},
+				"lblFav3": {
+					"type": "text",
+					"text": "オススメ3",
+					"left": 20,
+					"top": 280,
+					"width": 120,
+					"height": 20,
+					"fontSize": 12,
+					"stroke": "#444444"
+				},
+				"favList3": {
+					"type": "listbox",
+					"left": 140,
+					"top": 276,
+					"width": 560,
+					"height": 52,
+					"resizingMode": "legacy",
+					"currentItemSource": "Form.favSel3",
+					"dataSource": "Form.allMenus",
+					"listboxType": "collection",
+					"columns": [
+						{
+							"name": "colFav3",
+							"dataSource": "This.label",
+							"width": 540,
+							"minWidth": 270,
+							"truncateMode": "none",
+							"header": {
+								"name": "hcolFav3",
+								"text": "オススメ3"
+							}
+						}
+					]
+				},
+				"btnSave": {
+					"type": "button",
+					"text": "保存",
+					"left": 20,
+					"top": 400,
+					"width": 120,
+					"height": 40,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnSave.4dm"
+				},
+				"btnClose": {
+					"type": "button",
+					"text": "閉じる",
+					"left": 620,
+					"top": 500,
+					"width": 80,
+					"height": 32,
+					"action": "cancel"
+				}
+			}
+		}
+	],
+	"events": [
+		"onLoad"
+	]
+}

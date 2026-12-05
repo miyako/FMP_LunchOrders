@@ -1,0 +1,571 @@
+{
+	"stores": [
+		{
+			"id": "B99D5C9C-CB1D-4E70-85FE-918A84265DC9",
+			"name": "Nao's kitchen",
+			"orderMethod": "FAX",
+			"legacyOrderMethod": "1",
+			"contact": "012-3456-7890",
+			"closedDays": "土・日曜日・祝日",
+			"businessHours": "10-16時　火曜日、土日祝日",
+			"notes": "",
+			"createdAt": "2021-12-23 12:12:44",
+			"modifiedAt": "2022-04-07 16:52:46"
+		},
+		{
+			"id": "5F63B7C8-311E-489A-A056-551CE32D63B1",
+			"name": "お弁当のいたばし",
+			"orderMethod": "電話",
+			"legacyOrderMethod": "",
+			"contact": "023-4567-8901",
+			"closedDays": "なし",
+			"businessHours": "8-18時　日祝",
+			"notes": "",
+			"createdAt": "2022-02-02 15:19:19",
+			"modifiedAt": "2022-04-07 16:53:31"
+		},
+		{
+			"id": "03F6740B-24DE-4764-BF04-3A422AF85C8E",
+			"name": "カフェ ビネガー",
+			"orderMethod": "その他",
+			"legacyOrderMethod": "",
+			"contact": "order@osudaisuki.comom",
+			"closedDays": "",
+			"businessHours": "10-19時 水曜日",
+			"notes": "",
+			"createdAt": "2022-04-07 16:49:06",
+			"modifiedAt": "2022-04-07 16:53:59"
+		},
+		{
+			"id": "CD035409-3994-4CF5-ADA2-D0A5E28C58A4",
+			"name": "中華　パンダ",
+			"orderMethod": "電話",
+			"legacyOrderMethod": "",
+			"contact": "034-5678-9012",
+			"closedDays": "",
+			"businessHours": "10-18時　日月",
+			"notes": "",
+			"createdAt": "2022-04-07 16:53:59",
+			"modifiedAt": "2022-04-07 16:56:05"
+		},
+		{
+			"id": "FF4C8B78-48E5-4790-8F22-B38468E43DEA",
+			"name": "タイ料理　ソムタム",
+			"orderMethod": "",
+			"legacyOrderMethod": "",
+			"contact": "",
+			"closedDays": "",
+			"businessHours": "",
+			"notes": "",
+			"createdAt": "2022-04-07 17:05:32",
+			"modifiedAt": "2022-04-07 17:14:53"
+		}
+	],
+	"menuItems": [
+		{
+			"id": "2A437DCC-3415-4395-89E1-AE32F44594B4",
+			"storeID": "B99D5C9C-CB1D-4E70-85FE-918A84265DC9",
+			"name": "アップルパイ",
+			"notes": "",
+			"price": 500,
+			"isFavorite": false,
+			"createdAt": "2021-08-20 16:35:53",
+			"modifiedAt": "2022-04-07 16:49:03"
+		},
+		{
+			"id": "F891B730-1D09-4DF0-83B5-D7A1CCDD49AA",
+			"storeID": "B99D5C9C-CB1D-4E70-85FE-918A84265DC9",
+			"name": "ブラウニー",
+			"notes": "",
+			"price": 1200,
+			"isFavorite": false,
+			"createdAt": "2021-08-20 17:23:06",
+			"modifiedAt": "2022-04-07 16:49:03"
+		},
+		{
+			"id": "B5FE861C-0A02-4C48-9F8E-202392D199B5",
+			"storeID": "B99D5C9C-CB1D-4E70-85FE-918A84265DC9",
+			"name": "パウンドケーキ",
+			"notes": "",
+			"price": 800,
+			"isFavorite": false,
+			"createdAt": "2021-08-26 16:37:42",
+			"modifiedAt": "2022-04-07 16:49:03"
+		},
+		{
+			"id": "E14970A5-C328-4200-BC6E-EC77298363AF",
+			"storeID": "B99D5C9C-CB1D-4E70-85FE-918A84265DC9",
+			"name": "日替わりスイーツ",
+			"notes": "",
+			"price": 1000,
+			"isFavorite": false,
+			"createdAt": "2022-04-07 16:38:35",
+			"modifiedAt": "2022-04-07 16:43:03"
+		},
+		{
+			"id": "0CB962F2-2473-4BCD-9A71-9FBEB5263C6E",
+			"storeID": "5F63B7C8-311E-489A-A056-551CE32D63B1",
+			"name": "日替わり弁当A",
+			"notes": "",
+			"price": 1200,
+			"isFavorite": false,
+			"createdAt": "2022-04-07 16:39:34",
+			"modifiedAt": "2022-04-07 16:41:20"
+		},
+		{
+			"id": "32F16D54-DBB4-45F8-B0E6-DA41BF7EF6F6",
+			"storeID": "5F63B7C8-311E-489A-A056-551CE32D63B1",
+			"name": "日替わり弁当B",
+			"notes": "",
+			"price": 800,
+			"isFavorite": false,
+			"createdAt": "2022-04-07 16:39:47",
+			"modifiedAt": "2022-04-07 16:41:20"
+		},
+		{
+			"id": "FADEC36B-E984-4AF7-824C-84C3A6B54B29",
+			"storeID": "5F63B7C8-311E-489A-A056-551CE32D63B1",
+			"name": "唐揚げ弁当",
+			"notes": "",
+			"price": 600,
+			"isFavorite": false,
+			"createdAt": "2022-04-07 16:43:51",
+			"modifiedAt": "2022-04-07 16:47:38"
+		},
+		{
+			"id": "7EE06749-AE7C-42BB-8C54-BB91D2B1293F",
+			"storeID": "5F63B7C8-311E-489A-A056-551CE32D63B1",
+			"name": "ハンバーグ弁当",
+			"notes": "",
+			"price": 900,
+			"isFavorite": false,
+			"createdAt": "2022-04-07 16:43:55",
+			"modifiedAt": "2022-04-07 16:47:38"
+		},
+		{
+			"id": "6E0BF979-1961-469C-88E7-76A6538650E5",
+			"storeID": "5F63B7C8-311E-489A-A056-551CE32D63B1",
+			"name": "ショウガ焼き",
+			"notes": "",
+			"price": 700,
+			"isFavorite": false,
+			"createdAt": "2022-04-07 16:44:02",
+			"modifiedAt": "2022-04-07 16:47:38"
+		},
+		{
+			"id": "824C1790-9F74-4E39-A475-03A5C673E018",
+			"storeID": "5F63B7C8-311E-489A-A056-551CE32D63B1",
+			"name": "オムライス",
+			"notes": "",
+			"price": 800,
+			"isFavorite": false,
+			"createdAt": "2022-04-07 16:44:08",
+			"modifiedAt": "2022-04-07 16:47:38"
+		},
+		{
+			"id": "E58958D3-17E3-456F-BAC3-DC503B1E2888",
+			"storeID": "5F63B7C8-311E-489A-A056-551CE32D63B1",
+			"name": "ナポリタン",
+			"notes": "",
+			"price": 600,
+			"isFavorite": false,
+			"createdAt": "2022-04-07 16:44:13",
+			"modifiedAt": "2022-04-07 16:47:38"
+		},
+		{
+			"id": "3BF27C66-E528-40FA-86FE-069281150315",
+			"storeID": "03F6740B-24DE-4764-BF04-3A422AF85C8E",
+			"name": "10種目ディッシュ（日替わり）",
+			"notes": "",
+			"price": 1500,
+			"isFavorite": false,
+			"createdAt": "2022-04-07 16:50:15",
+			"modifiedAt": "2022-04-07 16:51:45"
+		},
+		{
+			"id": "650F3B43-F9DB-4D37-95C1-0FC4F7F3034D",
+			"storeID": "03F6740B-24DE-4764-BF04-3A422AF85C8E",
+			"name": "酢豚弁当",
+			"notes": "",
+			"price": 1000,
+			"isFavorite": false,
+			"createdAt": "2022-04-07 16:50:42",
+			"modifiedAt": "2022-04-07 16:51:45"
+		},
+		{
+			"id": "3D9CD815-4DB5-4BCF-A0C2-DD4E919E0960",
+			"storeID": "03F6740B-24DE-4764-BF04-3A422AF85C8E",
+			"name": "魚の南蛮漬け弁当",
+			"notes": "",
+			"price": 800,
+			"isFavorite": false,
+			"createdAt": "2022-04-07 16:50:59",
+			"modifiedAt": "2022-04-07 16:51:45"
+		},
+		{
+			"id": "1602CF42-B383-4141-B10B-BA6A464098A5",
+			"storeID": "03F6740B-24DE-4764-BF04-3A422AF85C8E",
+			"name": "ささ身梅カツ弁当",
+			"notes": "",
+			"price": 750,
+			"isFavorite": false,
+			"createdAt": "2022-04-07 16:51:38",
+			"modifiedAt": "2022-04-07 16:51:45"
+		},
+		{
+			"id": "B17A151C-0F25-4DE9-AFB1-63221F49678E",
+			"storeID": "CD035409-3994-4CF5-ADA2-D0A5E28C58A4",
+			"name": "ラーメン",
+			"notes": "",
+			"price": 600,
+			"isFavorite": false,
+			"createdAt": "2022-04-07 16:55:03",
+			"modifiedAt": "2022-04-07 16:56:05"
+		},
+		{
+			"id": "AAC5BBCC-5DDA-432D-B0B8-8182991DADF2",
+			"storeID": "CD035409-3994-4CF5-ADA2-D0A5E28C58A4",
+			"name": "チャーハン",
+			"notes": "",
+			"price": 450,
+			"isFavorite": false,
+			"createdAt": "2022-04-07 16:55:08",
+			"modifiedAt": "2022-04-07 16:56:05"
+		},
+		{
+			"id": "7E6A96D5-4A7A-4C2B-AFF2-801BF4CC73C7",
+			"storeID": "CD035409-3994-4CF5-ADA2-D0A5E28C58A4",
+			"name": "ラーメンチャーハンセット",
+			"notes": "",
+			"price": 800,
+			"isFavorite": false,
+			"createdAt": "2022-04-07 16:55:30",
+			"modifiedAt": "2022-04-07 16:56:05"
+		},
+		{
+			"id": "F05A2355-0EEB-45D7-8F4B-D61E8C69E211",
+			"storeID": "CD035409-3994-4CF5-ADA2-D0A5E28C58A4",
+			"name": "ラーメンギョウザセット",
+			"notes": "",
+			"price": 800,
+			"isFavorite": false,
+			"createdAt": "2022-04-07 16:55:40",
+			"modifiedAt": "2022-04-07 16:56:05"
+		},
+		{
+			"id": "CC4A70A9-C38C-42A2-A3B4-81E14F71E8FA",
+			"storeID": "CD035409-3994-4CF5-ADA2-D0A5E28C58A4",
+			"name": "ラーメンチャーハンギョウザ",
+			"notes": "",
+			"price": 1000,
+			"isFavorite": false,
+			"createdAt": "2022-04-07 16:55:53",
+			"modifiedAt": "2022-04-07 16:56:05"
+		},
+		{
+			"id": "C2C08544-76DA-485F-A307-7BF02E1F965E",
+			"storeID": "CD035409-3994-4CF5-ADA2-D0A5E28C58A4",
+			"name": "タンメン",
+			"notes": "",
+			"price": 700,
+			"isFavorite": false,
+			"createdAt": "2022-04-07 16:56:02",
+			"modifiedAt": "2022-04-07 16:56:05"
+		},
+		{
+			"id": "59E6A719-D719-4841-B505-82A06313E88C",
+			"storeID": "CD035409-3994-4CF5-ADA2-D0A5E28C58A4",
+			"name": "本日の定食（ライス、スープ付）",
+			"notes": "",
+			"price": 650,
+			"isFavorite": false,
+			"createdAt": "2022-04-07 16:56:41",
+			"modifiedAt": "2022-04-07 16:56:46"
+		},
+		{
+			"id": "88D43EC4-5A57-4B16-B9D0-A0551226D4BB",
+			"storeID": "FF4C8B78-48E5-4790-8F22-B38468E43DEA",
+			"name": "イエローカレー",
+			"notes": "",
+			"price": 700,
+			"isFavorite": false,
+			"createdAt": "2022-04-07 17:05:57",
+			"modifiedAt": "2022-04-07 17:14:53"
+		},
+		{
+			"id": "7B6F72FE-98B3-4002-BFE2-17A9E9EB5E11",
+			"storeID": "FF4C8B78-48E5-4790-8F22-B38468E43DEA",
+			"name": "グリーンカレー",
+			"notes": "",
+			"price": 700,
+			"isFavorite": false,
+			"createdAt": "2022-04-07 17:06:03",
+			"modifiedAt": "2022-04-07 17:14:53"
+		},
+		{
+			"id": "52F74247-95C0-4C72-8860-78AE32A1A275",
+			"storeID": "FF4C8B78-48E5-4790-8F22-B38468E43DEA",
+			"name": "レッドカレー",
+			"notes": "",
+			"price": 800,
+			"isFavorite": false,
+			"createdAt": "2022-04-07 17:06:10",
+			"modifiedAt": "2022-04-07 17:14:53"
+		},
+		{
+			"id": "F3B47529-847A-4F5F-BEA5-287CE5822BEB",
+			"storeID": "FF4C8B78-48E5-4790-8F22-B38468E43DEA",
+			"name": "パッタイ",
+			"notes": "",
+			"price": 650,
+			"isFavorite": false,
+			"createdAt": "2022-04-07 17:13:54",
+			"modifiedAt": "2022-04-07 17:14:53"
+		},
+		{
+			"id": "04036CD8-433B-42E4-8C72-21CF2DE7E5D7",
+			"storeID": "FF4C8B78-48E5-4790-8F22-B38468E43DEA",
+			"name": "鶏団子のフォー",
+			"notes": "",
+			"price": 650,
+			"isFavorite": false,
+			"createdAt": "2022-04-07 17:14:46",
+			"modifiedAt": "2022-04-07 17:14:53"
+		}
+	],
+	"users": [
+		{
+			"id": "74747CE9-B8FB-4E3F-8F7E-716F49D5287E",
+			"name": "山田　太郎",
+			"nameKana": "ヤマダ　タロウ",
+			"notes": "",
+			"employeeNo": "0123",
+			"department": "営業部",
+			"createdAt": "2020-12-26 10:45:09",
+			"modifiedAt": "2022-04-07 17:17:59"
+		},
+		{
+			"id": "39ACA591-351E-4AEA-8449-91048DF766A7",
+			"name": "田中　花",
+			"nameKana": "タナカ　ハナ",
+			"notes": "",
+			"employeeNo": "0124",
+			"department": "施設部",
+			"createdAt": "2021-08-24 13:39:35",
+			"modifiedAt": "2022-04-07 17:18:07"
+		},
+		{
+			"id": "3010D292-4371-4A46-B91E-2E899FDC009E",
+			"name": "伊藤　佳子",
+			"nameKana": "イトウ　ヨシコ",
+			"notes": "",
+			"employeeNo": "0125",
+			"department": "総務部",
+			"createdAt": "2022-04-07 16:26:33",
+			"modifiedAt": "2022-04-07 17:18:30"
+		},
+		{
+			"id": "3434FC16-3D34-49BD-9106-67866493998D",
+			"name": "高橋　拓",
+			"nameKana": "タカハシ　タク",
+			"notes": "",
+			"employeeNo": "0128",
+			"department": "営業部",
+			"createdAt": "2022-04-07 17:19:02",
+			"modifiedAt": "2022-04-07 17:19:22"
+		}
+	],
+	"orders": [
+		{
+			"id": "E4630ACB-8082-4CDB-9071-3255FA0F6E75",
+			"userID": "3010D292-4371-4A46-B91E-2E899FDC009E",
+			"menuID": "0CB962F2-2473-4BCD-9A71-9FBEB5263C6E",
+			"price": 1200,
+			"orderDate": "2022-02-07",
+			"isSettled": true,
+			"storeName": "お弁当のいたばし",
+			"itemName": "日替わり弁当A",
+			"createdAt": "2022-04-07 17:19:44",
+			"modifiedAt": "2022-04-07 17:24:43"
+		},
+		{
+			"id": "C62B9BC4-2584-44CF-9654-61F666D4E65D",
+			"userID": "3434FC16-3D34-49BD-9106-67866493998D",
+			"menuID": "0CB962F2-2473-4BCD-9A71-9FBEB5263C6E",
+			"price": 1200,
+			"orderDate": "2022-02-07",
+			"isSettled": false,
+			"storeName": "お弁当のいたばし",
+			"itemName": "日替わり弁当A",
+			"createdAt": "2022-04-07 17:19:52",
+			"modifiedAt": "2022-04-07 17:21:32"
+		},
+		{
+			"id": "6DC402B7-8CE2-4E49-A210-E01BC21E115F",
+			"userID": "74747CE9-B8FB-4E3F-8F7E-716F49D5287E",
+			"menuID": "FADEC36B-E984-4AF7-824C-84C3A6B54B29",
+			"price": 600,
+			"orderDate": "2022-02-07",
+			"isSettled": true,
+			"storeName": "お弁当のいたばし",
+			"itemName": "唐揚げ弁当",
+			"createdAt": "2022-04-07 17:20:01",
+			"modifiedAt": "2022-04-07 17:24:37"
+		},
+		{
+			"id": "7A18F902-B922-416F-98A6-28EC3A84CA2B",
+			"userID": "39ACA591-351E-4AEA-8449-91048DF766A7",
+			"menuID": "04036CD8-433B-42E4-8C72-21CF2DE7E5D7",
+			"price": 650,
+			"orderDate": "2022-02-07",
+			"isSettled": true,
+			"storeName": "タイ料理　ソムタム",
+			"itemName": "鶏団子のフォー",
+			"createdAt": "2022-04-07 17:20:15",
+			"modifiedAt": "2022-04-07 17:24:40"
+		},
+		{
+			"id": "751C3651-B6BB-4ED7-B99B-B07BBF19CA25",
+			"userID": "3010D292-4371-4A46-B91E-2E899FDC009E",
+			"menuID": "7EE06749-AE7C-42BB-8C54-BB91D2B1293F",
+			"price": 900,
+			"orderDate": "2022-03-07",
+			"isSettled": true,
+			"storeName": "お弁当のいたばし",
+			"itemName": "ハンバーグ弁当",
+			"createdAt": "2022-04-07 17:20:53",
+			"modifiedAt": "2022-04-07 17:24:44"
+		},
+		{
+			"id": "21A94276-269B-4537-951A-9F771493E77F",
+			"userID": "3434FC16-3D34-49BD-9106-67866493998D",
+			"menuID": "824C1790-9F74-4E39-A475-03A5C673E018",
+			"price": 800,
+			"orderDate": "2022-03-07",
+			"isSettled": false,
+			"storeName": "お弁当のいたばし",
+			"itemName": "オムライス",
+			"createdAt": "2022-04-07 17:21:01",
+			"modifiedAt": "2022-04-07 17:21:38"
+		},
+		{
+			"id": "FA1F0EC7-37B9-42DD-9B1F-BB67FA0AD783",
+			"userID": "39ACA591-351E-4AEA-8449-91048DF766A7",
+			"menuID": "59E6A719-D719-4841-B505-82A06313E88C",
+			"price": 650,
+			"orderDate": "2022-03-07",
+			"isSettled": true,
+			"storeName": "中華　パンダ",
+			"itemName": "本日の定食（ライス、スープ付）",
+			"createdAt": "2022-04-07 17:21:11",
+			"modifiedAt": "2022-04-07 17:24:41"
+		},
+		{
+			"id": "441389E7-96AB-4FBA-9667-E1E0DDDF9A68",
+			"userID": "74747CE9-B8FB-4E3F-8F7E-716F49D5287E",
+			"menuID": "3BF27C66-E528-40FA-86FE-069281150315",
+			"price": 1500,
+			"orderDate": "2022-03-07",
+			"isSettled": false,
+			"storeName": "カフェ ビネガー",
+			"itemName": "10種目ディッシュ（日替わり）",
+			"createdAt": "2022-04-07 17:21:21",
+			"modifiedAt": "2022-04-07 17:21:41"
+		},
+		{
+			"id": "4997156F-CD07-42CE-BE02-EE3D0228BA50",
+			"userID": "3434FC16-3D34-49BD-9106-67866493998D",
+			"menuID": "1602CF42-B383-4141-B10B-BA6A464098A5",
+			"price": 750,
+			"orderDate": "2022-04-07",
+			"isSettled": false,
+			"storeName": "カフェ ビネガー",
+			"itemName": "ささ身梅カツ弁当",
+			"createdAt": "2022-04-07 17:21:52",
+			"modifiedAt": "2022-04-07 17:21:52"
+		},
+		{
+			"id": "748682E1-5A08-4B1D-B4B5-DCE5BF42A6E5",
+			"userID": "3010D292-4371-4A46-B91E-2E899FDC009E",
+			"menuID": "0CB962F2-2473-4BCD-9A71-9FBEB5263C6E",
+			"price": 1200,
+			"orderDate": "2022-04-07",
+			"isSettled": false,
+			"storeName": "お弁当のいたばし",
+			"itemName": "日替わり弁当A",
+			"createdAt": "2022-04-07 17:22:01",
+			"modifiedAt": "2022-04-07 17:22:01"
+		},
+		{
+			"id": "C2F6C0A9-8141-4B8A-A289-DDEAD552E5F8",
+			"userID": "3434FC16-3D34-49BD-9106-67866493998D",
+			"menuID": "32F16D54-DBB4-45F8-B0E6-DA41BF7EF6F6",
+			"price": 800,
+			"orderDate": "2022-04-07",
+			"isSettled": false,
+			"storeName": "お弁当のいたばし",
+			"itemName": "日替わり弁当B",
+			"createdAt": "2022-04-07 17:22:14",
+			"modifiedAt": "2022-04-07 17:22:14"
+		},
+		{
+			"id": "3E30D6D9-85C2-47E3-BBCE-0A9AF11B2AF3",
+			"userID": "39ACA591-351E-4AEA-8449-91048DF766A7",
+			"menuID": "59E6A719-D719-4841-B505-82A06313E88C",
+			"price": 650,
+			"orderDate": "2022-04-07",
+			"isSettled": false,
+			"storeName": "中華　パンダ",
+			"itemName": "本日の定食（ライス、スープ付）",
+			"createdAt": "2022-04-07 17:22:23",
+			"modifiedAt": "2022-04-07 17:22:23"
+		},
+		{
+			"id": "9DEE93D5-097F-4983-B3F7-0C7C39F554F2",
+			"userID": "74747CE9-B8FB-4E3F-8F7E-716F49D5287E",
+			"menuID": "32F16D54-DBB4-45F8-B0E6-DA41BF7EF6F6",
+			"price": 800,
+			"orderDate": "2022-04-07",
+			"isSettled": false,
+			"storeName": "お弁当のいたばし",
+			"itemName": "日替わり弁当B",
+			"createdAt": "2022-04-07 17:22:29",
+			"modifiedAt": "2022-04-07 17:22:29"
+		},
+		{
+			"id": "A297723B-5123-4A62-9ACE-D6BEFA82E666",
+			"userID": "3434FC16-3D34-49BD-9106-67866493998D",
+			"menuID": "0CB962F2-2473-4BCD-9A71-9FBEB5263C6E",
+			"price": 1200,
+			"orderDate": "2022-04-28",
+			"isSettled": false,
+			"storeName": "お弁当のいたばし",
+			"itemName": "日替わり弁当A",
+			"createdAt": "2022-04-28 10:11:16",
+			"modifiedAt": "2022-04-28 10:11:16"
+		},
+		{
+			"id": "BD245E2F-FFD0-4E03-9747-CD58D422DC24",
+			"userID": "39ACA591-351E-4AEA-8449-91048DF766A7",
+			"menuID": "E14970A5-C328-4200-BC6E-EC77298363AF",
+			"price": 1000,
+			"orderDate": "2022-06-24",
+			"isSettled": false,
+			"storeName": "Nao's kitchen",
+			"itemName": "日替わりスイーツ",
+			"createdAt": "2022-06-24 10:56:35",
+			"modifiedAt": "2022-06-24 10:56:35"
+		}
+	],
+	"appSettings": [
+		{
+			"id": "34160E49-57FB-42D1-A8F9-6C4F66450F68",
+			"systemTitle": "弁当とりまとめ",
+			"favoriteMenu1": "0CB962F2-2473-4BCD-9A71-9FBEB5263C6E",
+			"favoriteMenu2": "32F16D54-DBB4-45F8-B0E6-DA41BF7EF6F6",
+			"favoriteMenu3": "59E6A719-D719-4841-B505-82A06313E88C",
+			"createdAt": "2020-10-20 10:59:08",
+			"modifiedAt": "2022-06-24 14:36:38"
+		}
+	]
+}

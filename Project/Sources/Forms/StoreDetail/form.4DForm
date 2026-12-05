@@ -1,0 +1,266 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 0,
+	"windowMinHeight": 0,
+	"windowMaxWidth": 32767,
+	"windowMaxHeight": 32767,
+	"rightMargin": 20,
+	"bottomMargin": 20,
+	"windowTitle": "店舗",
+	"destination": "detailScreen",
+	"method": "method.4dm",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"headerRect": {
+					"type": "rectangle",
+					"left": 0,
+					"top": 0,
+					"width": 720,
+					"height": 56,
+					"fill": "#2C3E50",
+					"stroke": "#2C3E50"
+				},
+				"headerTitle": {
+					"type": "text",
+					"text": "店舗",
+					"left": 20,
+					"top": 14,
+					"width": 400,
+					"height": 28,
+					"fontSize": 20,
+					"fontWeight": "bold",
+					"stroke": "#FFFFFF"
+				},
+				"f_name": {
+					"type": "input",
+					"dataSource": "Form.store.name",
+					"dataSourceTypeHint": "text",
+					"left": 20,
+					"top": 80,
+					"width": 300,
+					"height": 26
+				},
+				"l_name": {
+					"type": "text",
+					"text": "店舗名",
+					"left": 20,
+					"top": 78,
+					"width": 300,
+					"height": 20,
+					"fontSize": 12,
+					"stroke": "#444444"
+				},
+				"f_orderMethod": {
+					"type": "input",
+					"dataSource": "Form.store.orderMethod",
+					"dataSourceTypeHint": "text",
+					"left": 20,
+					"top": 120,
+					"width": 300,
+					"height": 26
+				},
+				"l_orderMethod": {
+					"type": "text",
+					"text": "注文方法",
+					"left": 20,
+					"top": 118,
+					"width": 300,
+					"height": 20,
+					"fontSize": 12,
+					"stroke": "#444444"
+				},
+				"f_contact": {
+					"type": "input",
+					"dataSource": "Form.store.contact",
+					"dataSourceTypeHint": "text",
+					"left": 20,
+					"top": 160,
+					"width": 300,
+					"height": 26
+				},
+				"l_contact": {
+					"type": "text",
+					"text": "連絡先",
+					"left": 20,
+					"top": 158,
+					"width": 300,
+					"height": 20,
+					"fontSize": 12,
+					"stroke": "#444444"
+				},
+				"f_businessHours": {
+					"type": "input",
+					"dataSource": "Form.store.businessHours",
+					"dataSourceTypeHint": "text",
+					"left": 20,
+					"top": 200,
+					"width": 300,
+					"height": 26
+				},
+				"l_businessHours": {
+					"type": "text",
+					"text": "営業時間",
+					"left": 20,
+					"top": 198,
+					"width": 300,
+					"height": 20,
+					"fontSize": 12,
+					"stroke": "#444444"
+				},
+				"f_closedDays": {
+					"type": "input",
+					"dataSource": "Form.store.closedDays",
+					"dataSourceTypeHint": "text",
+					"left": 20,
+					"top": 240,
+					"width": 300,
+					"height": 26
+				},
+				"l_closedDays": {
+					"type": "text",
+					"text": "定休日",
+					"left": 20,
+					"top": 238,
+					"width": 300,
+					"height": 20,
+					"fontSize": 12,
+					"stroke": "#444444"
+				},
+				"f_notes": {
+					"type": "input",
+					"dataSource": "Form.store.notes",
+					"dataSourceTypeHint": "text",
+					"left": 20,
+					"top": 280,
+					"width": 300,
+					"height": 26
+				},
+				"l_notes": {
+					"type": "text",
+					"text": "備考",
+					"left": 20,
+					"top": 278,
+					"width": 300,
+					"height": 20,
+					"fontSize": 12,
+					"stroke": "#444444"
+				},
+				"lblMenus": {
+					"type": "text",
+					"text": "メニュー",
+					"left": 360,
+					"top": 68,
+					"width": 120,
+					"height": 20,
+					"fontSize": 12,
+					"stroke": "#444444"
+				},
+				"menuCount": {
+					"type": "input",
+					"dataSource": "Form.menuCount",
+					"dataSourceTypeHint": "text",
+					"left": 560,
+					"top": 70,
+					"width": 140,
+					"height": 22,
+					"enterable": false,
+					"borderStyle": "none",
+					"hideFocusRing": true,
+					"textAlign": "right"
+				},
+				"menusList": {
+					"type": "listbox",
+					"left": 360,
+					"top": 96,
+					"width": 340,
+					"height": 380,
+					"resizingMode": "legacy",
+					"currentItemSource": "Form.selectedMenu",
+					"dataSource": "Form.menus",
+					"listboxType": "collection",
+					"columns": [
+						{
+							"name": "colMName",
+							"dataSource": "This.name",
+							"width": 160,
+							"minWidth": 80,
+							"truncateMode": "none",
+							"header": {
+								"name": "hcolMName",
+								"text": "商品名"
+							}
+						},
+						{
+							"name": "colMPrice",
+							"dataSource": "This.price",
+							"width": 80,
+							"minWidth": 40,
+							"truncateMode": "none",
+							"header": {
+								"name": "hcolMPrice",
+								"text": "価格"
+							},
+							"horizontalAlignment": "right"
+						},
+						{
+							"name": "colMFav",
+							"dataSource": "This.isFavorite",
+							"width": 80,
+							"minWidth": 40,
+							"truncateMode": "none",
+							"header": {
+								"name": "hcolMFav",
+								"text": "おすすめ"
+							}
+						}
+					]
+				},
+				"btnSave": {
+					"type": "button",
+					"text": "保存",
+					"left": 20,
+					"top": 360,
+					"width": 90,
+					"height": 34,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnSave.4dm"
+				},
+				"btnDelete": {
+					"type": "button",
+					"text": "削除",
+					"left": 120,
+					"top": 360,
+					"width": 90,
+					"height": 34,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnDelete.4dm"
+				},
+				"btnClose": {
+					"type": "button",
+					"text": "閉じる",
+					"left": 620,
+					"top": 500,
+					"width": 80,
+					"height": 32,
+					"action": "cancel"
+				}
+			}
+		}
+	],
+	"events": [
+		"onLoad"
+	]
+}

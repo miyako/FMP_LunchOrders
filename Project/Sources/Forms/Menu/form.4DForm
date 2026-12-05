@@ -1,0 +1,144 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 0,
+	"windowMinHeight": 0,
+	"windowMaxWidth": 32767,
+	"windowMaxHeight": 32767,
+	"rightMargin": 20,
+	"bottomMargin": 20,
+	"windowTitle": "弁当とりまとめ",
+	"destination": "detailScreen",
+	"method": "method.4dm",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"headerRect": {
+					"type": "rectangle",
+					"left": 0,
+					"top": 0,
+					"width": 720,
+					"height": 56,
+					"fill": "#2C3E50",
+					"stroke": "#2C3E50"
+				},
+				"headerTitle": {
+					"type": "text",
+					"text": "弁当とりまとめ",
+					"left": 20,
+					"top": 14,
+					"width": 400,
+					"height": 28,
+					"fontSize": 20,
+					"fontWeight": "bold",
+					"stroke": "#FFFFFF"
+				},
+				"subTitle": {
+					"type": "text",
+					"text": "弁当の注文・店舗・利用者を管理します",
+					"left": 0,
+					"top": 64,
+					"width": 720,
+					"height": 22,
+					"textAlign": "center",
+					"fontSize": 12,
+					"stroke": "#666666"
+				},
+				"btnOrder": {
+					"type": "button",
+					"text": "注文する",
+					"left": 60,
+					"top": 110,
+					"width": 180,
+					"height": 44,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnOrder.4dm"
+				},
+				"btnStores": {
+					"type": "button",
+					"text": "店舗一覧",
+					"left": 300,
+					"top": 110,
+					"width": 180,
+					"height": 44,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnStores.4dm"
+				},
+				"btnMenuItems": {
+					"type": "button",
+					"text": "メニュー一覧",
+					"left": 60,
+					"top": 170,
+					"width": 180,
+					"height": 44,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnMenuItems.4dm"
+				},
+				"btnUsers": {
+					"type": "button",
+					"text": "利用者一覧",
+					"left": 300,
+					"top": 170,
+					"width": 180,
+					"height": 44,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnUsers.4dm"
+				},
+				"btnFav": {
+					"type": "button",
+					"text": "オススメ設定",
+					"left": 60,
+					"top": 230,
+					"width": 180,
+					"height": 44,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnFav.4dm"
+				},
+				"btnOutput": {
+					"type": "button",
+					"text": "集計出力",
+					"left": 300,
+					"top": 230,
+					"width": 180,
+					"height": 44,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnOutput.4dm"
+				},
+				"btnAbout": {
+					"type": "button",
+					"text": "このアプリについて",
+					"left": 270,
+					"top": 310,
+					"width": 180,
+					"height": 44,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnAbout.4dm"
+				}
+			}
+		}
+	],
+	"events": [
+		"onLoad"
+	]
+}
