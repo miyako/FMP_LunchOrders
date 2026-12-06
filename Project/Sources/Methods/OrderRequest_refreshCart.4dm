@@ -3,7 +3,7 @@
 var $total : Integer
 var $i : Integer
 
-For ($i; 1; Form.cart.length)
+For ($i; 0; Form.cart.length-1)
 	$total:=$total+Form.cart[$i].price
 End for 
 Form.totalText:="合計 ¥"+String($total)

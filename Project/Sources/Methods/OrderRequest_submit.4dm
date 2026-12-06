@@ -17,7 +17,7 @@ If (Form.cart.length=0)
 End if 
 $uid:=Form.selectedUserItem.id
 
-For ($i; 1; Form.cart.length)
+For ($i; 0; Form.cart.length-1)
 	$menu:=ds.MenuItems.get(Form.cart[$i].menuID)
 	If ($menu#Null)
 		$o:=ds.Orders.new()
