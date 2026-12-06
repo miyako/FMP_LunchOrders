@@ -9,7 +9,7 @@
 	"windowMinHeight": 0,
 	"windowMaxWidth": 32767,
 	"windowMaxHeight": 32767,
-	"rightMargin": 20,
+	"rightMargin": 0,
 	"bottomMargin": 20,
 	"windowTitle": "オススメ設定",
 	"destination": "detailScreen",
@@ -54,7 +54,7 @@
 					"type": "text",
 					"text": "オススメ1",
 					"left": 20,
-					"top": 120,
+					"top": 110,
 					"width": 120,
 					"height": 20,
 					"fontSize": 12,
@@ -63,9 +63,9 @@
 				"favList1": {
 					"type": "listbox",
 					"left": 140,
-					"top": 116,
+					"top": 104,
 					"width": 560,
-					"height": 52,
+					"height": 92,
 					"resizingMode": "legacy",
 					"currentItemSource": "Form.favSel1",
 					"dataSource": "Form.allMenus",
@@ -80,7 +80,8 @@
 							"header": {
 								"name": "hcolFav1",
 								"text": "オススメ1"
-							}
+							},
+							"enterable": false
 						}
 					]
 				},
@@ -88,7 +89,7 @@
 					"type": "text",
 					"text": "オススメ2",
 					"left": 20,
-					"top": 200,
+					"top": 210,
 					"width": 120,
 					"height": 20,
 					"fontSize": 12,
@@ -97,9 +98,9 @@
 				"favList2": {
 					"type": "listbox",
 					"left": 140,
-					"top": 196,
+					"top": 204,
 					"width": 560,
-					"height": 52,
+					"height": 92,
 					"resizingMode": "legacy",
 					"currentItemSource": "Form.favSel2",
 					"dataSource": "Form.allMenus",
@@ -114,7 +115,8 @@
 							"header": {
 								"name": "hcolFav2",
 								"text": "オススメ2"
-							}
+							},
+							"enterable": false
 						}
 					]
 				},
@@ -122,7 +124,7 @@
 					"type": "text",
 					"text": "オススメ3",
 					"left": 20,
-					"top": 280,
+					"top": 310,
 					"width": 120,
 					"height": 20,
 					"fontSize": 12,
@@ -131,9 +133,9 @@
 				"favList3": {
 					"type": "listbox",
 					"left": 140,
-					"top": 276,
+					"top": 304,
 					"width": 560,
-					"height": 52,
+					"height": 92,
 					"resizingMode": "legacy",
 					"currentItemSource": "Form.favSel3",
 					"dataSource": "Form.allMenus",
@@ -148,7 +150,8 @@
 							"header": {
 								"name": "hcolFav3",
 								"text": "オススメ3"
-							}
+							},
+							"enterable": false
 						}
 					]
 				},
@@ -156,7 +159,7 @@
 					"type": "button",
 					"text": "保存",
 					"left": 20,
-					"top": 400,
+					"top": 412,
 					"width": 120,
 					"height": 40,
 					"events": [
@@ -168,7 +171,7 @@
 					"type": "button",
 					"text": "閉じる",
 					"left": 620,
-					"top": 500,
+					"top": 496,
 					"width": 80,
 					"height": 32,
 					"action": "cancel"
@@ -178,5 +181,6 @@
 	],
 	"events": [
 		"onLoad"
-	]
+	],
+	"colorScheme": "light"
 }

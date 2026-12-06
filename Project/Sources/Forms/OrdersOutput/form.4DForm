@@ -9,7 +9,7 @@
 	"windowMinHeight": 0,
 	"windowMaxWidth": 32767,
 	"windowMaxHeight": 32767,
-	"rightMargin": 20,
+	"rightMargin": 0,
 	"bottomMargin": 20,
 	"windowTitle": "集計出力",
 	"destination": "detailScreen",
@@ -70,7 +70,8 @@
 							"header": {
 								"name": "hcolDay",
 								"text": "日付"
-							}
+							},
+							"enterable": false
 						}
 					],
 					"events": [
@@ -89,7 +90,8 @@
 					"enterable": false,
 					"borderStyle": "none",
 					"hideFocusRing": true,
-					"fontWeight": "bold"
+					"fontWeight": "bold",
+					"multiline": "no"
 				},
 				"dayRowsList": {
 					"type": "listbox",
@@ -110,7 +112,8 @@
 							"header": {
 								"name": "hcolDS",
 								"text": "店舗"
-							}
+							},
+							"enterable": false
 						},
 						{
 							"name": "colDI",
@@ -121,7 +124,8 @@
 							"header": {
 								"name": "hcolDI",
 								"text": "商品"
-							}
+							},
+							"enterable": false
 						},
 						{
 							"name": "colDC",
@@ -133,7 +137,8 @@
 								"name": "hcolDC",
 								"text": "数"
 							},
-							"horizontalAlignment": "right"
+							"horizontalAlignment": "right",
+							"enterable": false
 						},
 						{
 							"name": "colDT",
@@ -145,7 +150,8 @@
 								"name": "hcolDT",
 								"text": "金額"
 							},
-							"horizontalAlignment": "right"
+							"horizontalAlignment": "right",
+							"enterable": false
 						}
 					]
 				},
@@ -160,7 +166,8 @@
 					"enterable": false,
 					"borderStyle": "none",
 					"hideFocusRing": true,
-					"fontWeight": "bold"
+					"fontWeight": "bold",
+					"multiline": "no"
 				},
 				"lblMonth": {
 					"type": "text",
@@ -186,8 +193,8 @@
 					"type": "listbox",
 					"left": 360,
 					"top": 134,
-					"width": 160,
-					"height": 60,
+					"width": 150,
+					"height": 88,
 					"resizingMode": "legacy",
 					"currentItemSource": "Form.selectedMonth",
 					"dataSource": "Form.monthList",
@@ -202,7 +209,8 @@
 							"header": {
 								"name": "hcolMonth",
 								"text": "月"
-							}
+							},
+							"enterable": false
 						}
 					],
 					"events": [
@@ -225,7 +233,7 @@
 					"left": 530,
 					"top": 134,
 					"width": 170,
-					"height": 60,
+					"height": 88,
 					"resizingMode": "legacy",
 					"currentItemSource": "Form.selectedUser",
 					"dataSource": "Form.userList",
@@ -240,7 +248,8 @@
 							"header": {
 								"name": "hcolUPick",
 								"text": "利用者"
-							}
+							},
+							"enterable": false
 						}
 					],
 					"events": [
@@ -253,20 +262,21 @@
 					"dataSource": "Form.monthTitle",
 					"dataSourceTypeHint": "text",
 					"left": 360,
-					"top": 210,
+					"top": 230,
 					"width": 340,
 					"height": 22,
 					"enterable": false,
 					"borderStyle": "none",
 					"hideFocusRing": true,
-					"fontWeight": "bold"
+					"fontWeight": "bold",
+					"multiline": "no"
 				},
 				"monthRowsList": {
 					"type": "listbox",
 					"left": 360,
-					"top": 238,
+					"top": 258,
 					"width": 340,
-					"height": 200,
+					"height": 190,
 					"resizingMode": "legacy",
 					"dataSource": "Form.monthRows",
 					"listboxType": "collection",
@@ -280,7 +290,8 @@
 							"header": {
 								"name": "hcolMDate",
 								"text": "日付"
-							}
+							},
+							"enterable": false
 						},
 						{
 							"name": "colMItem",
@@ -291,7 +302,8 @@
 							"header": {
 								"name": "hcolMItem",
 								"text": "商品"
-							}
+							},
+							"enterable": false
 						},
 						{
 							"name": "colMStore",
@@ -302,7 +314,8 @@
 							"header": {
 								"name": "hcolMStore",
 								"text": "店舗"
-							}
+							},
+							"enterable": false
 						},
 						{
 							"name": "colMPrice",
@@ -314,7 +327,8 @@
 								"name": "hcolMPrice",
 								"text": "価格"
 							},
-							"horizontalAlignment": "right"
+							"horizontalAlignment": "right",
+							"enterable": false
 						},
 						{
 							"name": "colMSettled",
@@ -325,7 +339,8 @@
 							"header": {
 								"name": "hcolMSettled",
 								"text": "精算"
-							}
+							},
+							"enterable": false
 						}
 					]
 				},
@@ -334,18 +349,20 @@
 					"dataSource": "Form.monthTotalText",
 					"dataSourceTypeHint": "text",
 					"left": 360,
-					"top": 470,
+					"top": 458,
 					"width": 340,
 					"height": 24,
 					"enterable": false,
 					"borderStyle": "none",
 					"hideFocusRing": true,
-					"fontWeight": "bold"
+					"fontWeight": "bold",
+					"multiline": "no"
 				}
 			}
 		}
 	],
 	"events": [
 		"onLoad"
-	]
+	],
+	"colorScheme": "light"
 }

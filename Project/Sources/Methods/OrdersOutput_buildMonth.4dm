@@ -7,7 +7,13 @@ var $userID : Text
 var $rows : Collection
 var $grand : Integer
 
-If ((Form.selectedMonth=Null) | (Form.selectedUser=Null) | (Form.selectedUser.id=""))
+If (Form.selectedMonth=Null)
+	return 
+End if 
+If (Form.selectedUser=Null)
+	return 
+End if 
+If (Form.selectedUser.id="")
 	return 
 End if 
 $m1:=Date(Form.selectedMonth.key+"-01")

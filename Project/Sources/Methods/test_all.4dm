@@ -74,12 +74,17 @@ If ($u#Null)
 	End if
 	var $o : cs.OrdersEntity
 	$o:=$u.orders.first()
-	If (($o#Null) & ($o.storeName#"") & ($o.itemName#""))
-		$pass+=1
-		LOG EVENT(Into system standard outputs; "PASS order snapshots storeName/itemName")
+	If ($o#Null)
+		If (($o.storeName#"") & ($o.itemName#""))
+			$pass+=1
+			LOG EVENT(Into system standard outputs; "PASS order snapshots storeName/itemName")
+		Else
+			$fail+=1
+			LOG EVENT(Into system standard outputs; "FAIL order snapshots")
+		End if
 	Else
 		$fail+=1
-		LOG EVENT(Into system standard outputs; "FAIL order snapshots")
+		LOG EVENT(Into system standard outputs; "FAIL order snapshots: null order")
 	End if
 Else
 	$fail+=1

@@ -5,8 +5,10 @@ var $store : cs.StoresEntity
 Case of 
 	: (FORM Event.code=On Load)
 		$store:=Form.store
-		If (($store#Null) & ($store.id=""))
-			// new record placeholder
+		If ($store#Null)
+			If ($store.id="")
+				// new record placeholder
+			End if 
 		End if 
 		StoreDetail_reloadMenus()
 End case 

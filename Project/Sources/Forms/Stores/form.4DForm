@@ -9,7 +9,7 @@
 	"windowMinHeight": 0,
 	"windowMaxWidth": 32767,
 	"windowMaxHeight": 32767,
-	"rightMargin": 20,
+	"rightMargin": 0,
 	"bottomMargin": 20,
 	"windowTitle": "店舗一覧",
 	"destination": "detailScreen",
@@ -52,7 +52,9 @@
 					"borderStyle": "none",
 					"hideFocusRing": true,
 					"textAlign": "right",
-					"stroke": "#FFFFFF"
+					"stroke": "#FFFFFF",
+					"multiline": "no",
+					"fill": "#2C3E50"
 				},
 				"storesList": {
 					"type": "listbox",
@@ -74,7 +76,8 @@
 							"header": {
 								"name": "hcolName",
 								"text": "店舗名"
-							}
+							},
+							"enterable": false
 						},
 						{
 							"name": "colMethod",
@@ -85,7 +88,8 @@
 							"header": {
 								"name": "hcolMethod",
 								"text": "注文方法"
-							}
+							},
+							"enterable": false
 						},
 						{
 							"name": "colContact",
@@ -96,7 +100,8 @@
 							"header": {
 								"name": "hcolContact",
 								"text": "連絡先"
-							}
+							},
+							"enterable": false
 						},
 						{
 							"name": "colHours",
@@ -107,7 +112,8 @@
 							"header": {
 								"name": "hcolHours",
 								"text": "営業時間"
-							}
+							},
+							"enterable": false
 						}
 					],
 					"events": [
@@ -132,5 +138,6 @@
 	],
 	"events": [
 		"onLoad"
-	]
+	],
+	"colorScheme": "light"
 }

@@ -9,7 +9,7 @@
 	"windowMinHeight": 0,
 	"windowMaxWidth": 32767,
 	"windowMaxHeight": 32767,
-	"rightMargin": 20,
+	"rightMargin": 0,
 	"bottomMargin": 20,
 	"windowTitle": "利用者一覧",
 	"destination": "detailScreen",
@@ -52,7 +52,9 @@
 					"borderStyle": "none",
 					"hideFocusRing": true,
 					"textAlign": "right",
-					"stroke": "#FFFFFF"
+					"stroke": "#FFFFFF",
+					"multiline": "no",
+					"fill": "#2C3E50"
 				},
 				"usersList": {
 					"type": "listbox",
@@ -74,7 +76,8 @@
 							"header": {
 								"name": "hcolUname",
 								"text": "氏名"
-							}
+							},
+							"enterable": false
 						},
 						{
 							"name": "colUkana",
@@ -85,7 +88,8 @@
 							"header": {
 								"name": "hcolUkana",
 								"text": "カナ"
-							}
+							},
+							"enterable": false
 						},
 						{
 							"name": "colUno",
@@ -96,7 +100,8 @@
 							"header": {
 								"name": "hcolUno",
 								"text": "管理番号"
-							}
+							},
+							"enterable": false
 						},
 						{
 							"name": "colUdept",
@@ -107,7 +112,8 @@
 							"header": {
 								"name": "hcolUdept",
 								"text": "所属"
-							}
+							},
+							"enterable": false
 						},
 						{
 							"name": "colUtotal",
@@ -119,7 +125,8 @@
 								"name": "hcolUtotal",
 								"text": "依頼総額"
 							},
-							"horizontalAlignment": "right"
+							"horizontalAlignment": "right",
+							"enterable": false
 						}
 					],
 					"events": [
@@ -144,5 +151,6 @@
 	],
 	"events": [
 		"onLoad"
-	]
+	],
+	"colorScheme": "light"
 }

@@ -9,7 +9,7 @@
 	"windowMinHeight": 0,
 	"windowMaxWidth": 32767,
 	"windowMaxHeight": 32767,
-	"rightMargin": 20,
+	"rightMargin": 0,
 	"bottomMargin": 20,
 	"windowTitle": "注文する",
 	"destination": "detailScreen",
@@ -70,7 +70,8 @@
 							"header": {
 								"name": "hcolUser",
 								"text": "依頼者"
-							}
+							},
+							"enterable": false
 						}
 					]
 				},
@@ -135,7 +136,7 @@
 					"left": 260,
 					"top": 92,
 					"width": 440,
-					"height": 86,
+					"height": 92,
 					"resizingMode": "legacy",
 					"currentItemSource": "Form.selectedStoreItem",
 					"dataSource": "Form.storeList",
@@ -150,7 +151,8 @@
 							"header": {
 								"name": "hcolStore",
 								"text": "店舗"
-							}
+							},
+							"enterable": false
 						}
 					],
 					"events": [
@@ -188,7 +190,8 @@
 							"header": {
 								"name": "hcolName",
 								"text": "商品名"
-							}
+							},
+							"enterable": false
 						},
 						{
 							"name": "colStore",
@@ -199,7 +202,8 @@
 							"header": {
 								"name": "hcolStore",
 								"text": "店舗"
-							}
+							},
+							"enterable": false
 						},
 						{
 							"name": "colPrice",
@@ -211,7 +215,8 @@
 								"name": "hcolPrice",
 								"text": "価格"
 							},
-							"horizontalAlignment": "right"
+							"horizontalAlignment": "right",
+							"enterable": false
 						}
 					],
 					"events": [
@@ -234,7 +239,7 @@
 					"left": 260,
 					"top": 430,
 					"width": 440,
-					"height": 64,
+					"height": 96,
 					"resizingMode": "legacy",
 					"dataSource": "Form.cart",
 					"listboxType": "collection",
@@ -248,7 +253,8 @@
 							"header": {
 								"name": "hcolItem",
 								"text": "商品"
-							}
+							},
+							"enterable": false
 						},
 						{
 							"name": "colCartPrice",
@@ -260,7 +266,8 @@
 								"name": "hcolCartPrice",
 								"text": "価格"
 							},
-							"horizontalAlignment": "right"
+							"horizontalAlignment": "right",
+							"enterable": false
 						}
 					]
 				},
@@ -269,32 +276,34 @@
 					"dataSource": "Form.totalText",
 					"dataSourceTypeHint": "text",
 					"left": 260,
-					"top": 508,
+					"top": 534,
 					"width": 220,
 					"height": 24,
 					"enterable": false,
 					"borderStyle": "none",
 					"hideFocusRing": true,
-					"fontWeight": "bold"
+					"fontWeight": "bold",
+					"multiline": "no"
 				},
 				"cartCount": {
 					"type": "input",
 					"dataSource": "Form.cartCount",
 					"dataSourceTypeHint": "text",
 					"left": 490,
-					"top": 508,
+					"top": 534,
 					"width": 120,
 					"height": 24,
 					"enterable": false,
 					"borderStyle": "none",
 					"hideFocusRing": true,
-					"textAlign": "right"
+					"textAlign": "right",
+					"multiline": "no"
 				},
 				"btnAddMenu": {
 					"type": "button",
 					"text": "追加",
 					"left": 260,
-					"top": 546,
+					"top": 566,
 					"width": 90,
 					"height": 34,
 					"events": [
@@ -304,9 +313,9 @@
 				},
 				"btnClear": {
 					"type": "button",
-					"text": "び直す",
+					"text": "クリア",
 					"left": 360,
-					"top": 546,
+					"top": 566,
 					"width": 90,
 					"height": 34,
 					"events": [
@@ -318,7 +327,7 @@
 					"type": "button",
 					"text": "注文を確定",
 					"left": 560,
-					"top": 546,
+					"top": 566,
 					"width": 140,
 					"height": 34,
 					"events": [
@@ -331,5 +340,6 @@
 	],
 	"events": [
 		"onLoad"
-	]
+	],
+	"colorScheme": "light"
 }

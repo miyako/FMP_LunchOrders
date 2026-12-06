@@ -9,7 +9,7 @@
 	"windowMinHeight": 0,
 	"windowMaxWidth": 32767,
 	"windowMaxHeight": 32767,
-	"rightMargin": 20,
+	"rightMargin": 0,
 	"bottomMargin": 20,
 	"windowTitle": "店舗",
 	"destination": "detailScreen",
@@ -45,15 +45,16 @@
 					"dataSource": "Form.store.name",
 					"dataSourceTypeHint": "text",
 					"left": 20,
-					"top": 80,
+					"top": 88,
 					"width": 300,
-					"height": 26
+					"height": 26,
+					"multiline": "no"
 				},
 				"l_name": {
 					"type": "text",
 					"text": "店舗名",
 					"left": 20,
-					"top": 78,
+					"top": 64,
 					"width": 300,
 					"height": 20,
 					"fontSize": 12,
@@ -64,15 +65,16 @@
 					"dataSource": "Form.store.orderMethod",
 					"dataSourceTypeHint": "text",
 					"left": 20,
-					"top": 120,
+					"top": 144,
 					"width": 300,
-					"height": 26
+					"height": 26,
+					"multiline": "no"
 				},
 				"l_orderMethod": {
 					"type": "text",
 					"text": "注文方法",
 					"left": 20,
-					"top": 118,
+					"top": 120,
 					"width": 300,
 					"height": 20,
 					"fontSize": 12,
@@ -83,15 +85,16 @@
 					"dataSource": "Form.store.contact",
 					"dataSourceTypeHint": "text",
 					"left": 20,
-					"top": 160,
+					"top": 200,
 					"width": 300,
-					"height": 26
+					"height": 26,
+					"multiline": "no"
 				},
 				"l_contact": {
 					"type": "text",
 					"text": "連絡先",
 					"left": 20,
-					"top": 158,
+					"top": 176,
 					"width": 300,
 					"height": 20,
 					"fontSize": 12,
@@ -102,15 +105,16 @@
 					"dataSource": "Form.store.businessHours",
 					"dataSourceTypeHint": "text",
 					"left": 20,
-					"top": 200,
+					"top": 256,
 					"width": 300,
-					"height": 26
+					"height": 26,
+					"multiline": "no"
 				},
 				"l_businessHours": {
 					"type": "text",
 					"text": "営業時間",
 					"left": 20,
-					"top": 198,
+					"top": 232,
 					"width": 300,
 					"height": 20,
 					"fontSize": 12,
@@ -121,15 +125,16 @@
 					"dataSource": "Form.store.closedDays",
 					"dataSourceTypeHint": "text",
 					"left": 20,
-					"top": 240,
+					"top": 312,
 					"width": 300,
-					"height": 26
+					"height": 26,
+					"multiline": "no"
 				},
 				"l_closedDays": {
 					"type": "text",
 					"text": "定休日",
 					"left": 20,
-					"top": 238,
+					"top": 288,
 					"width": 300,
 					"height": 20,
 					"fontSize": 12,
@@ -140,15 +145,16 @@
 					"dataSource": "Form.store.notes",
 					"dataSourceTypeHint": "text",
 					"left": 20,
-					"top": 280,
+					"top": 368,
 					"width": 300,
-					"height": 26
+					"height": 26,
+					"multiline": "no"
 				},
 				"l_notes": {
 					"type": "text",
 					"text": "備考",
 					"left": 20,
-					"top": 278,
+					"top": 344,
 					"width": 300,
 					"height": 20,
 					"fontSize": 12,
@@ -175,7 +181,8 @@
 					"enterable": false,
 					"borderStyle": "none",
 					"hideFocusRing": true,
-					"textAlign": "right"
+					"textAlign": "right",
+					"multiline": "no"
 				},
 				"menusList": {
 					"type": "listbox",
@@ -197,7 +204,8 @@
 							"header": {
 								"name": "hcolMName",
 								"text": "商品名"
-							}
+							},
+							"enterable": false
 						},
 						{
 							"name": "colMPrice",
@@ -209,7 +217,8 @@
 								"name": "hcolMPrice",
 								"text": "価格"
 							},
-							"horizontalAlignment": "right"
+							"horizontalAlignment": "right",
+							"enterable": false
 						},
 						{
 							"name": "colMFav",
@@ -220,7 +229,8 @@
 							"header": {
 								"name": "hcolMFav",
 								"text": "おすすめ"
-							}
+							},
+							"enterable": false
 						}
 					]
 				},
@@ -228,7 +238,7 @@
 					"type": "button",
 					"text": "保存",
 					"left": 20,
-					"top": 360,
+					"top": 410,
 					"width": 90,
 					"height": 34,
 					"events": [
@@ -240,7 +250,7 @@
 					"type": "button",
 					"text": "削除",
 					"left": 120,
-					"top": 360,
+					"top": 410,
 					"width": 90,
 					"height": 34,
 					"events": [
@@ -262,5 +272,6 @@
 	],
 	"events": [
 		"onLoad"
-	]
+	],
+	"colorScheme": "light"
 }

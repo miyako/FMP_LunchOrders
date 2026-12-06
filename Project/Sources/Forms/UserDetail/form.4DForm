@@ -9,7 +9,7 @@
 	"windowMinHeight": 0,
 	"windowMaxWidth": 32767,
 	"windowMaxHeight": 32767,
-	"rightMargin": 20,
+	"rightMargin": 0,
 	"bottomMargin": 20,
 	"windowTitle": "利用者",
 	"destination": "detailScreen",
@@ -45,15 +45,16 @@
 					"dataSource": "Form.user.name",
 					"dataSourceTypeHint": "text",
 					"left": 20,
-					"top": 80,
+					"top": 88,
 					"width": 300,
-					"height": 26
+					"height": 26,
+					"multiline": "no"
 				},
 				"l_name": {
 					"type": "text",
 					"text": "氏名",
 					"left": 20,
-					"top": 78,
+					"top": 64,
 					"width": 300,
 					"height": 20,
 					"fontSize": 12,
@@ -64,15 +65,16 @@
 					"dataSource": "Form.user.nameKana",
 					"dataSourceTypeHint": "text",
 					"left": 20,
-					"top": 120,
+					"top": 144,
 					"width": 300,
-					"height": 26
+					"height": 26,
+					"multiline": "no"
 				},
 				"l_nameKana": {
 					"type": "text",
 					"text": "氏名カナ",
 					"left": 20,
-					"top": 118,
+					"top": 120,
 					"width": 300,
 					"height": 20,
 					"fontSize": 12,
@@ -83,15 +85,16 @@
 					"dataSource": "Form.user.employeeNo",
 					"dataSourceTypeHint": "text",
 					"left": 20,
-					"top": 160,
+					"top": 200,
 					"width": 200,
-					"height": 26
+					"height": 26,
+					"multiline": "no"
 				},
 				"l_employeeNo": {
 					"type": "text",
 					"text": "管理番号",
 					"left": 20,
-					"top": 158,
+					"top": 176,
 					"width": 200,
 					"height": 20,
 					"fontSize": 12,
@@ -102,15 +105,16 @@
 					"dataSource": "Form.user.department",
 					"dataSourceTypeHint": "text",
 					"left": 20,
-					"top": 200,
+					"top": 256,
 					"width": 300,
-					"height": 26
+					"height": 26,
+					"multiline": "no"
 				},
 				"l_department": {
 					"type": "text",
 					"text": "所属部署",
 					"left": 20,
-					"top": 198,
+					"top": 232,
 					"width": 300,
 					"height": 20,
 					"fontSize": 12,
@@ -121,15 +125,16 @@
 					"dataSource": "Form.user.notes",
 					"dataSourceTypeHint": "text",
 					"left": 20,
-					"top": 240,
+					"top": 312,
 					"width": 300,
-					"height": 26
+					"height": 26,
+					"multiline": "no"
 				},
 				"l_notes": {
 					"type": "text",
 					"text": "備考",
 					"left": 20,
-					"top": 238,
+					"top": 288,
 					"width": 300,
 					"height": 20,
 					"fontSize": 12,
@@ -156,7 +161,8 @@
 					"enterable": false,
 					"borderStyle": "none",
 					"hideFocusRing": true,
-					"textAlign": "right"
+					"textAlign": "right",
+					"multiline": "no"
 				},
 				"ordersList": {
 					"type": "listbox",
@@ -178,7 +184,8 @@
 							"header": {
 								"name": "hcolODate",
 								"text": "日付"
-							}
+							},
+							"enterable": false
 						},
 						{
 							"name": "colOItem",
@@ -189,7 +196,8 @@
 							"header": {
 								"name": "hcolOItem",
 								"text": "商品"
-							}
+							},
+							"enterable": false
 						},
 						{
 							"name": "colOStore",
@@ -200,7 +208,8 @@
 							"header": {
 								"name": "hcolOStore",
 								"text": "店舗"
-							}
+							},
+							"enterable": false
 						},
 						{
 							"name": "colOPrice",
@@ -212,7 +221,8 @@
 								"name": "hcolOPrice",
 								"text": "価格"
 							},
-							"horizontalAlignment": "right"
+							"horizontalAlignment": "right",
+							"enterable": false
 						},
 						{
 							"name": "colOSettled",
@@ -223,7 +233,8 @@
 							"header": {
 								"name": "hcolOSettled",
 								"text": "精算"
-							}
+							},
+							"enterable": false
 						}
 					]
 				},
@@ -265,5 +276,6 @@
 	],
 	"events": [
 		"onLoad"
-	]
+	],
+	"colorScheme": "light"
 }

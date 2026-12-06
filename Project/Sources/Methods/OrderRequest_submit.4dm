@@ -7,7 +7,11 @@ var $uid : Text
 var $i : Integer
 var $count : Integer
 
-If ((Form.selectedUserItem=Null) | (Form.selectedUserItem.id=""))
+If (Form.selectedUserItem=Null)
+	ALERT("依頼者を選択してください。")
+	return 
+End if 
+If (Form.selectedUserItem.id="")
 	ALERT("依頼者を選択してください。")
 	return 
 End if 

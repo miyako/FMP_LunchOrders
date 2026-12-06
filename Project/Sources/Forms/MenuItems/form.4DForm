@@ -9,7 +9,7 @@
 	"windowMinHeight": 0,
 	"windowMaxWidth": 32767,
 	"windowMaxHeight": 32767,
-	"rightMargin": 20,
+	"rightMargin": 0,
 	"bottomMargin": 20,
 	"windowTitle": "メニュー一覧",
 	"destination": "detailScreen",
@@ -52,7 +52,9 @@
 					"borderStyle": "none",
 					"hideFocusRing": true,
 					"textAlign": "right",
-					"stroke": "#FFFFFF"
+					"stroke": "#FFFFFF",
+					"multiline": "no",
+					"fill": "#2C3E50"
 				},
 				"itemsList": {
 					"type": "listbox",
@@ -74,7 +76,8 @@
 							"header": {
 								"name": "hcolIname",
 								"text": "商品名"
-							}
+							},
+							"enterable": false
 						},
 						{
 							"name": "colIstore",
@@ -85,7 +88,8 @@
 							"header": {
 								"name": "hcolIstore",
 								"text": "店舗"
-							}
+							},
+							"enterable": false
 						},
 						{
 							"name": "colIprice",
@@ -97,7 +101,8 @@
 								"name": "hcolIprice",
 								"text": "価格"
 							},
-							"horizontalAlignment": "right"
+							"horizontalAlignment": "right",
+							"enterable": false
 						},
 						{
 							"name": "colIfav",
@@ -108,7 +113,8 @@
 							"header": {
 								"name": "hcolIfav",
 								"text": "おすすめ"
-							}
+							},
+							"enterable": false
 						}
 					],
 					"events": [
@@ -133,5 +139,6 @@
 	],
 	"events": [
 		"onLoad"
-	]
+	],
+	"colorScheme": "light"
 }
