@@ -6,7 +6,7 @@
 |---|---|
 | Title | `弁当とりまとめ` |
 | Destination | `detailScreen` |
-| Color scheme | `light` |
+| Color scheme | `system` |
 | Canvas | 720 x 374 |
 
 ## Description

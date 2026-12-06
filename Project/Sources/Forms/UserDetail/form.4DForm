@@ -58,7 +58,8 @@
 					"width": 300,
 					"height": 20,
 					"fontSize": 12,
-					"stroke": "#444444"
+					"stroke": "automatic",
+					"fill": "automatic"
 				},
 				"f_nameKana": {
 					"type": "input",
@@ -78,7 +79,8 @@
 					"width": 300,
 					"height": 20,
 					"fontSize": 12,
-					"stroke": "#444444"
+					"stroke": "automatic",
+					"fill": "automatic"
 				},
 				"f_employeeNo": {
 					"type": "input",
@@ -98,7 +100,8 @@
 					"width": 200,
 					"height": 20,
 					"fontSize": 12,
-					"stroke": "#444444"
+					"stroke": "automatic",
+					"fill": "automatic"
 				},
 				"f_department": {
 					"type": "input",
@@ -118,7 +121,8 @@
 					"width": 300,
 					"height": 20,
 					"fontSize": 12,
-					"stroke": "#444444"
+					"stroke": "automatic",
+					"fill": "automatic"
 				},
 				"f_notes": {
 					"type": "input",
@@ -138,7 +142,8 @@
 					"width": 300,
 					"height": 20,
 					"fontSize": 12,
-					"stroke": "#444444"
+					"stroke": "automatic",
+					"fill": "automatic"
 				},
 				"lblOrders": {
 					"type": "text",
@@ -148,7 +153,8 @@
 					"width": 120,
 					"height": 20,
 					"fontSize": 12,
-					"stroke": "#444444"
+					"stroke": "automatic",
+					"fill": "automatic"
 				},
 				"orderCount": {
 					"type": "input",
@@ -162,7 +168,9 @@
 					"borderStyle": "none",
 					"hideFocusRing": true,
 					"textAlign": "right",
-					"multiline": "no"
+					"multiline": "no",
+					"stroke": "automatic",
+					"fill": "automatic"
 				},
 				"ordersList": {
 					"type": "listbox",
@@ -236,7 +244,10 @@
 							},
 							"enterable": false
 						}
-					]
+					],
+					"alternateFill": "automaticAlternate",
+					"fill": "automatic",
+					"stroke": "automatic"
 				},
 				"btnSave": {
 					"type": "button",
@@ -276,6 +287,5 @@
 	],
 	"events": [
 		"onLoad"
-	],
-	"colorScheme": "light"
+	]
 }

@@ -29,7 +29,9 @@
 					"height": 40,
 					"textAlign": "center",
 					"fontSize": 24,
-					"fontWeight": "bold"
+					"fontWeight": "bold",
+					"stroke": "automatic",
+					"fill": "automatic"
 				},
 				"versionText": {
 					"type": "text",
@@ -39,7 +41,9 @@
 					"width": 480,
 					"height": 20,
 					"textAlign": "center",
-					"fontSize": 12
+					"fontSize": 12,
+					"stroke": "automatic",
+					"fill": "automatic"
 				},
 				"systemTitle": {
 					"type": "input",
@@ -52,7 +56,9 @@
 					"enterable": false,
 					"borderStyle": "none",
 					"hideFocusRing": true,
-					"multiline": "no"
+					"multiline": "no",
+					"stroke": "automatic",
+					"fill": "automatic"
 				},
 				"noteText": {
 					"type": "text",
@@ -62,7 +68,9 @@
 					"width": 480,
 					"height": 20,
 					"textAlign": "center",
-					"fontSize": 12
+					"fontSize": 12,
+					"stroke": "automatic",
+					"fill": "automatic"
 				},
 				"btnClose": {
 					"type": "button",
@@ -81,6 +89,5 @@
 	],
 	"events": [
 		"onLoad"
-	],
-	"colorScheme": "light"
+	]
 }

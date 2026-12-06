@@ -58,7 +58,8 @@
 					"width": 300,
 					"height": 20,
 					"fontSize": 12,
-					"stroke": "#444444"
+					"stroke": "automatic",
+					"fill": "automatic"
 				},
 				"f_price": {
 					"type": "input",
@@ -78,7 +79,8 @@
 					"width": 120,
 					"height": 20,
 					"fontSize": 12,
-					"stroke": "#444444"
+					"stroke": "automatic",
+					"fill": "automatic"
 				},
 				"f_notes": {
 					"type": "input",
@@ -98,7 +100,8 @@
 					"width": 300,
 					"height": 20,
 					"fontSize": 12,
-					"stroke": "#444444"
+					"stroke": "automatic",
+					"fill": "automatic"
 				},
 				"l_store": {
 					"type": "text",
@@ -108,7 +111,8 @@
 					"width": 120,
 					"height": 20,
 					"fontSize": 12,
-					"stroke": "#444444"
+					"stroke": "automatic",
+					"fill": "automatic"
 				},
 				"storeList": {
 					"type": "listbox",
@@ -133,7 +137,10 @@
 							},
 							"enterable": false
 						}
-					]
+					],
+					"alternateFill": "automaticAlternate",
+					"fill": "automatic",
+					"stroke": "automatic"
 				},
 				"favCheck": {
 					"type": "checkbox",
@@ -187,6 +194,5 @@
 	],
 	"events": [
 		"onLoad"
-	],
-	"colorScheme": "light"
+	]
 }

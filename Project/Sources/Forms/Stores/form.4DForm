@@ -119,7 +119,10 @@
 					"events": [
 						"onDoubleClick"
 					],
-					"method": "ObjectMethods/storesList.4dm"
+					"method": "ObjectMethods/storesList.4dm",
+					"alternateFill": "automaticAlternate",
+					"fill": "automatic",
+					"stroke": "automatic"
 				},
 				"btnAdd": {
 					"type": "button",
@@ -138,6 +141,5 @@
 	],
 	"events": [
 		"onLoad"
-	],
-	"colorScheme": "light"
+	]
 }

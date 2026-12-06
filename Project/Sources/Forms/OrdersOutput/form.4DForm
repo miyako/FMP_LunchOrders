@@ -48,7 +48,8 @@
 					"width": 120,
 					"height": 20,
 					"fontSize": 12,
-					"stroke": "#444444"
+					"stroke": "automatic",
+					"fill": "automatic"
 				},
 				"dayList": {
 					"type": "listbox",
@@ -77,7 +78,10 @@
 					"events": [
 						"onClick"
 					],
-					"method": "ObjectMethods/dayList.4dm"
+					"method": "ObjectMethods/dayList.4dm",
+					"alternateFill": "automaticAlternate",
+					"fill": "automatic",
+					"stroke": "automatic"
 				},
 				"dayTitle": {
 					"type": "input",
@@ -91,7 +95,9 @@
 					"borderStyle": "none",
 					"hideFocusRing": true,
 					"fontWeight": "bold",
-					"multiline": "no"
+					"multiline": "no",
+					"stroke": "automatic",
+					"fill": "automatic"
 				},
 				"dayRowsList": {
 					"type": "listbox",
@@ -153,7 +159,10 @@
 							"horizontalAlignment": "right",
 							"enterable": false
 						}
-					]
+					],
+					"alternateFill": "automaticAlternate",
+					"fill": "automatic",
+					"stroke": "automatic"
 				},
 				"dayTotalText": {
 					"type": "input",
@@ -167,7 +176,9 @@
 					"borderStyle": "none",
 					"hideFocusRing": true,
 					"fontWeight": "bold",
-					"multiline": "no"
+					"multiline": "no",
+					"stroke": "automatic",
+					"fill": "automatic"
 				},
 				"lblMonth": {
 					"type": "text",
@@ -177,7 +188,8 @@
 					"width": 200,
 					"height": 20,
 					"fontSize": 12,
-					"stroke": "#444444"
+					"stroke": "automatic",
+					"fill": "automatic"
 				},
 				"lblMonthPick": {
 					"type": "text",
@@ -187,7 +199,8 @@
 					"width": 60,
 					"height": 20,
 					"fontSize": 12,
-					"stroke": "#444444"
+					"stroke": "automatic",
+					"fill": "automatic"
 				},
 				"monthList": {
 					"type": "listbox",
@@ -216,7 +229,10 @@
 					"events": [
 						"onClick"
 					],
-					"method": "ObjectMethods/monthList.4dm"
+					"method": "ObjectMethods/monthList.4dm",
+					"alternateFill": "automaticAlternate",
+					"fill": "automatic",
+					"stroke": "automatic"
 				},
 				"lblUserPick": {
 					"type": "text",
@@ -226,7 +242,8 @@
 					"width": 60,
 					"height": 20,
 					"fontSize": 12,
-					"stroke": "#444444"
+					"stroke": "automatic",
+					"fill": "automatic"
 				},
 				"userPickList": {
 					"type": "listbox",
@@ -255,7 +272,10 @@
 					"events": [
 						"onClick"
 					],
-					"method": "ObjectMethods/userPickList.4dm"
+					"method": "ObjectMethods/userPickList.4dm",
+					"alternateFill": "automaticAlternate",
+					"fill": "automatic",
+					"stroke": "automatic"
 				},
 				"monthTitle": {
 					"type": "input",
@@ -269,7 +289,9 @@
 					"borderStyle": "none",
 					"hideFocusRing": true,
 					"fontWeight": "bold",
-					"multiline": "no"
+					"multiline": "no",
+					"stroke": "automatic",
+					"fill": "automatic"
 				},
 				"monthRowsList": {
 					"type": "listbox",
@@ -342,7 +364,10 @@
 							},
 							"enterable": false
 						}
-					]
+					],
+					"alternateFill": "automaticAlternate",
+					"fill": "automatic",
+					"stroke": "automatic"
 				},
 				"monthTotalText": {
 					"type": "input",
@@ -356,13 +381,14 @@
 					"borderStyle": "none",
 					"hideFocusRing": true,
 					"fontWeight": "bold",
-					"multiline": "no"
+					"multiline": "no",
+					"stroke": "automatic",
+					"fill": "automatic"
 				}
 			}
 		}
 	],
 	"events": [
 		"onLoad"
-	],
-	"colorScheme": "light"
+	]
 }

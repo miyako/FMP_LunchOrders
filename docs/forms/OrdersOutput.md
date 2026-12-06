@@ -6,7 +6,7 @@
 |---|---|
 | Title | `集計出力` |
 | Destination | `detailScreen` |
-| Color scheme | `light` |
+| Color scheme | `system` |
 | Canvas | 720 x 514 |
 
 ## Description

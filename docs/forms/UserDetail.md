@@ -6,7 +6,7 @@
 |---|---|
 | Title | `利用者` |
 | Destination | `detailScreen` |
-| Color scheme | `light` |
+| Color scheme | `system` |
 | Canvas | 720 x 552 |
 
 ## Description

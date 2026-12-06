@@ -48,7 +48,8 @@
 					"width": 120,
 					"height": 20,
 					"fontSize": 12,
-					"stroke": "#444444"
+					"stroke": "automatic",
+					"fill": "automatic"
 				},
 				"userList": {
 					"type": "listbox",
@@ -73,7 +74,10 @@
 							},
 							"enterable": false
 						}
-					]
+					],
+					"alternateFill": "automaticAlternate",
+					"fill": "automatic",
+					"stroke": "automatic"
 				},
 				"lblFav": {
 					"type": "text",
@@ -83,7 +87,8 @@
 					"width": 120,
 					"height": 20,
 					"fontSize": 12,
-					"stroke": "#444444"
+					"stroke": "automatic",
+					"fill": "automatic"
 				},
 				"btnFav1": {
 					"type": "button",
@@ -129,7 +134,8 @@
 					"width": 160,
 					"height": 20,
 					"fontSize": 12,
-					"stroke": "#444444"
+					"stroke": "automatic",
+					"fill": "automatic"
 				},
 				"storeList": {
 					"type": "listbox",
@@ -158,7 +164,10 @@
 					"events": [
 						"onClick"
 					],
-					"method": "ObjectMethods/storeList.4dm"
+					"method": "ObjectMethods/storeList.4dm",
+					"alternateFill": "automaticAlternate",
+					"fill": "automatic",
+					"stroke": "automatic"
 				},
 				"lblMenu": {
 					"type": "text",
@@ -168,7 +177,8 @@
 					"width": 120,
 					"height": 20,
 					"fontSize": 12,
-					"stroke": "#444444"
+					"stroke": "automatic",
+					"fill": "automatic"
 				},
 				"menuList": {
 					"type": "listbox",
@@ -222,7 +232,10 @@
 					"events": [
 						"onDoubleClick"
 					],
-					"method": "ObjectMethods/menuList.4dm"
+					"method": "ObjectMethods/menuList.4dm",
+					"alternateFill": "automaticAlternate",
+					"fill": "automatic",
+					"stroke": "automatic"
 				},
 				"lblCart": {
 					"type": "text",
@@ -232,7 +245,8 @@
 					"width": 120,
 					"height": 20,
 					"fontSize": 12,
-					"stroke": "#444444"
+					"stroke": "automatic",
+					"fill": "automatic"
 				},
 				"cartList": {
 					"type": "listbox",
@@ -269,7 +283,10 @@
 							"horizontalAlignment": "right",
 							"enterable": false
 						}
-					]
+					],
+					"alternateFill": "automaticAlternate",
+					"fill": "automatic",
+					"stroke": "automatic"
 				},
 				"totalText": {
 					"type": "input",
@@ -283,7 +300,9 @@
 					"borderStyle": "none",
 					"hideFocusRing": true,
 					"fontWeight": "bold",
-					"multiline": "no"
+					"multiline": "no",
+					"stroke": "automatic",
+					"fill": "automatic"
 				},
 				"cartCount": {
 					"type": "input",
@@ -297,7 +316,9 @@
 					"borderStyle": "none",
 					"hideFocusRing": true,
 					"textAlign": "right",
-					"multiline": "no"
+					"multiline": "no",
+					"stroke": "automatic",
+					"fill": "automatic"
 				},
 				"btnAddMenu": {
 					"type": "button",
@@ -340,6 +361,5 @@
 	],
 	"events": [
 		"onLoad"
-	],
-	"colorScheme": "light"
+	]
 }

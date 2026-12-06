@@ -6,7 +6,7 @@
 |---|---|
 | Title | `オススメ設定` |
 | Destination | `detailScreen` |
-| Color scheme | `light` |
+| Color scheme | `system` |
 | Canvas | 720 x 548 |
 
 ## Description

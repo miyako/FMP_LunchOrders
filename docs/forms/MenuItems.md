@@ -6,7 +6,7 @@
 |---|---|
 | Title | `メニュー一覧` |
 | Destination | `detailScreen` |
-| Color scheme | `light` |
+| Color scheme | `system` |
 | Canvas | 720 x 524 |
 
 ## Description

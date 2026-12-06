@@ -132,7 +132,10 @@
 					"events": [
 						"onDoubleClick"
 					],
-					"method": "ObjectMethods/usersList.4dm"
+					"method": "ObjectMethods/usersList.4dm",
+					"alternateFill": "automaticAlternate",
+					"fill": "automatic",
+					"stroke": "automatic"
 				},
 				"btnAdd": {
 					"type": "button",
@@ -151,6 +154,5 @@
 	],
 	"events": [
 		"onLoad"
-	],
-	"colorScheme": "light"
+	]
 }

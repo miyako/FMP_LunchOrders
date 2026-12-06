@@ -48,7 +48,8 @@
 					"width": 680,
 					"height": 20,
 					"fontSize": 12,
-					"stroke": "#444444"
+					"stroke": "automatic",
+					"fill": "automatic"
 				},
 				"lblFav1": {
 					"type": "text",
@@ -58,7 +59,8 @@
 					"width": 120,
 					"height": 20,
 					"fontSize": 12,
-					"stroke": "#444444"
+					"stroke": "automatic",
+					"fill": "automatic"
 				},
 				"favList1": {
 					"type": "listbox",
@@ -83,7 +85,10 @@
 							},
 							"enterable": false
 						}
-					]
+					],
+					"alternateFill": "automaticAlternate",
+					"fill": "automatic",
+					"stroke": "automatic"
 				},
 				"lblFav2": {
 					"type": "text",
@@ -93,7 +98,8 @@
 					"width": 120,
 					"height": 20,
 					"fontSize": 12,
-					"stroke": "#444444"
+					"stroke": "automatic",
+					"fill": "automatic"
 				},
 				"favList2": {
 					"type": "listbox",
@@ -118,7 +124,10 @@
 							},
 							"enterable": false
 						}
-					]
+					],
+					"alternateFill": "automaticAlternate",
+					"fill": "automatic",
+					"stroke": "automatic"
 				},
 				"lblFav3": {
 					"type": "text",
@@ -128,7 +137,8 @@
 					"width": 120,
 					"height": 20,
 					"fontSize": 12,
-					"stroke": "#444444"
+					"stroke": "automatic",
+					"fill": "automatic"
 				},
 				"favList3": {
 					"type": "listbox",
@@ -153,7 +163,10 @@
 							},
 							"enterable": false
 						}
-					]
+					],
+					"alternateFill": "automaticAlternate",
+					"fill": "automatic",
+					"stroke": "automatic"
 				},
 				"btnSave": {
 					"type": "button",
@@ -181,6 +194,5 @@
 	],
 	"events": [
 		"onLoad"
-	],
-	"colorScheme": "light"
+	]
 }

@@ -6,7 +6,7 @@
 |---|---|
 | Title | `このアプリについて` |
 | Destination | `detailScreen` |
-| Color scheme | `light` |
+| Color scheme | `system` |
 | Canvas | 500 x 332 |
 
 ## Description

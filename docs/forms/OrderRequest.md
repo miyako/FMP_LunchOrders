@@ -6,7 +6,7 @@
 |---|---|
 | Title | `注文する` |
 | Destination | `detailScreen` |
-| Color scheme | `light` |
+| Color scheme | `system` |
 | Canvas | 720 x 620 |
 
 ## Description
