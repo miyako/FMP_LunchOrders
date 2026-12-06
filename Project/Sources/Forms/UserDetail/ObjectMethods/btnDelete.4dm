@@ -1,5 +1,6 @@
 If (Form.user#Null)
-	If (CONFIRM("この利用者を削除しますか？"))
+	CONFIRM("この利用者を削除しますか？"; "削除"; "キャンセル")
+	If (OK=1)
 		Form.user.drop()
 		CANCEL
 	End if 

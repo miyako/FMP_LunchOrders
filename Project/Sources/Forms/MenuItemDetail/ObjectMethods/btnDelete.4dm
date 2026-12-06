@@ -1,5 +1,6 @@
 If (Form.item#Null)
-	If (CONFIRM("このメニューを削除しますか？"))
+	CONFIRM("このメニューを削除しますか？"; "削除"; "キャンセル")
+	If (OK=1)
 		Form.item.drop()
 		CANCEL
 	End if 
